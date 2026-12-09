@@ -1,0 +1,12 @@
+target: pdkihp130
+unit: um2
+metric: um2
+base:
+  fixed: 38500.0
+margin: 0.05
+error:
+  bound: 0.05
+  sign: over
+corner:
+  pdk: ihp130
+  freq_mhz: 80
