@@ -2,8 +2,15 @@ name: pdkihp130
 version: 0.1.0
 spec: '2.0'
 kind: target
+layer: X-Target
 lang:
 - bsv
+identity:
+  slug: pdkihp130-openxirang-target
+  display_name: IHP SG13G2 130nm Physical Target Provider
+  summary: IHP SG13G2 TechABI socket provider and 130nm PriceABI calibration package.
+  category: infrastructure
+  maturity: simulated
 provides:
 - tech.sram
 - tech.pad
@@ -12,9 +19,3 @@ provides:
 - tech.flow
 deps:
   xrabi: ^0.1
-identity:
-  slug: pdkihp130-openxirang-target
-  display_name: IHP SG13G2 130nm Physical Target Provider
-  summary: IHP SG13G2 TechABI socket provider and 130nm PriceABI calibration package.
-  category: infrastructure
-  maturity: simulated
