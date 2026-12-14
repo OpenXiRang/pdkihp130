@@ -10,3 +10,584 @@ error:
 corner:
   pdk: ihp130
   freq_mhz: 80
+sta: false
+note: pre-STA Liberty-mapped area (unconstrained; timing/STA not run)
+source: sg13g2_stdcell_typ_1p20V_25C.lib (IHP-Open-PDK ihp-sg13g2) + yosys (oss-cad-suite
+  20260827)
+entries:
+  aclint:
+    base:
+      fixed: 16628.26
+    cells: 1130
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  acpi:
+    base:
+      fixed: 14001.95
+    cells: 881
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  adc:
+    base:
+      fixed: 6806.42
+    cells: 473
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  ainfo:
+    base:
+      fixed: 141.52
+    cells: 15
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  alerthdl:
+    base:
+      fixed: 6801.13
+    cells: 442
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  apic:
+    base:
+      fixed: 99442.95
+    cells: 6085
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  aplic:
+    base:
+      fixed: 121661.23
+    cells: 8790
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  audio:
+    base:
+      fixed: 24235.62
+    cells: 1532
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  busprobe:
+    base:
+      fixed: 22562.37
+    cells: 1432
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  cache:
+    base:
+      fixed: 22847.57
+    cells: 1549
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  can:
+    base:
+      fixed: 81605.29
+    cells: 5767
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  cordic:
+    base:
+      fixed: 38121.22
+    cells: 2669
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  crc:
+    base:
+      fixed: 25805.98
+    cells: 1947
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  crypto:
+    base:
+      fixed: 693766.08
+    cells: 50594
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  cvfpu:
+    base:
+      fixed: 63624.88
+    cells: 5652
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  cxl:
+    base:
+      fixed: 73930.6
+    cells: 4595
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  dac:
+    base:
+      fixed: 18409.92
+    cells: 1170
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  ddrc:
+    base:
+      fixed: 23937.34
+    cells: 1535
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  dma:
+    base:
+      fixed: 29182.39
+    cells: 2086
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  dvp:
+    base:
+      fixed: 43464.1
+    cells: 2828
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  efuse:
+    base:
+      fixed: 48786.76
+    cells: 2572
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  ela:
+    base:
+      fixed: 101552.5
+    cells: 5995
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  erouter:
+    base:
+      fixed: 423477.22
+    cells: 26322
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  espi:
+    base:
+      fixed: 61770.15
+    cells: 3718
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  eswitch:
+    base:
+      fixed: 335173.85
+    cells: 24519
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  etherbone:
+    base:
+      fixed: 104025.07
+    cells: 6280
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  evunit:
+    base:
+      fixed: 12475.78
+    cells: 809
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  fec:
+    base:
+      fixed: 34594.03
+    cells: 2294
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  fft:
+    base:
+      fixed: 286015.44
+    cells: 20486
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  fir:
+    base:
+      fixed: 324248.82
+    cells: 29463
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  gic:
+    base:
+      fixed: 44187.63
+    cells: 3690
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  gpio:
+    base:
+      fixed: 13654.19
+    cells: 818
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  gzip:
+    base:
+      fixed: 117570.81
+    cells: 7985
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  hda:
+    base:
+      fixed: 12843.91
+    cells: 813
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  hdmi:
+    base:
+      fixed: 19823.64
+    cells: 1424
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  hwpe:
+    base:
+      fixed: 54588.19
+    cells: 4581
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  hyperbus:
+    base:
+      fixed: 106933.59
+    cells: 6531
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  i2c:
+    base:
+      fixed: 8075.4
+    cells: 539
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  imsic:
+    base:
+      fixed: 17971.97
+    cells: 1343
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  iommu:
+    base:
+      fixed: 35311.21
+    cells: 2244
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  iopmp:
+    base:
+      fixed: 62344.56
+    cells: 4263
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  ipmi:
+    base:
+      fixed: 12802.29
+    cells: 796
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  iso7816:
+    base:
+      fixed: 8834.77
+    cells: 547
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  jesd204:
+    base:
+      fixed: 11911.73
+    cells: 728
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  jpeg:
+    base:
+      fixed: 171528.08
+    cells: 15202
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  keymgr:
+    base:
+      fixed: 28412.56
+    cells: 1728
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  lcctrl:
+    base:
+      fixed: 9163.36
+    cells: 588
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  lcdc:
+    base:
+      fixed: 22886.5
+    cells: 1586
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  lpic:
+    base:
+      fixed: 26099.35
+    cells: 1683
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  mbox:
+    base:
+      fixed: 5646.22
+    cells: 372
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  mil1553:
+    base:
+      fixed: 21691.38
+    cells: 1303
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  mipi:
+    base:
+      fixed: 17664.02
+    cells: 1079
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  nand:
+    base:
+      fixed: 4292.3
+    cells: 262
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  npu:
+    base:
+      fixed: 574195.72
+    cells: 38946
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  nvme:
+    base:
+      fixed: 202336.9
+    cells: 12156
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  onew:
+    base:
+      fixed: 9684.02
+    cells: 637
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  otbn:
+    base:
+      fixed: 87358.26
+    cells: 5955
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  pattgen:
+    base:
+      fixed: 15694.94
+    cells: 994
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  pcie:
+    base:
+      fixed: 83120.69
+    cells: 5307
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  pflash:
+    base:
+      fixed: 188660.82
+    cells: 10763
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  pinmux:
+    base:
+      fixed: 33323.23
+    cells: 2060
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  pmu:
+    base:
+      fixed: 12183.66
+    cells: 855
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  ps2:
+    base:
+      fixed: 11419.08
+    cells: 711
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  puf:
+    base:
+      fixed: 64967.2
+    cells: 3975
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  pwm:
+    base:
+      fixed: 18779.23
+    cells: 1219
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  qei:
+    base:
+      fixed: 16947.25
+    cells: 1117
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  qmem:
+    base:
+      fixed: 17596.24
+    cells: 1073
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  rcu:
+    base:
+      fixed: 8156.56
+    cells: 527
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  rng:
+    base:
+      fixed: 7730.63
+    cells: 488
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  rocc:
+    base:
+      fixed: 17881.29
+    cells: 1225
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  rom:
+    base:
+      fixed: 439.08
+    cells: 26
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  rtc:
+    base:
+      fixed: 19256.72
+    cells: 1297
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  rvcore:
+    base:
+      fixed: 282640.62
+    cells: 22032
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  rvdbg:
+    base:
+      fixed: 19041.75
+    cells: 1103
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  rvtrace:
+    base:
+      fixed: 90742.6
+    cells: 4888
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  sata:
+    base:
+      fixed: 15494.75
+    cells: 970
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  scsi:
+    base:
+      fixed: 182110.42
+    cells: 10897
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  sdhci:
+    base:
+      fixed: 399927.02
+    cells: 24015
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  sdram:
+    base:
+      fixed: 16635.86
+    cells: 954
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  serdes:
+    base:
+      fixed: 11778.03
+    cells: 883
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  simdev:
+    base:
+      fixed: 35150.41
+    cells: 2105
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  spacewire:
+    base:
+      fixed: 6448.04
+    cells: 393
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  spi:
+    base:
+      fixed: 14647.46
+    cells: 930
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  spis:
+    base:
+      fixed: 19951.86
+    cells: 1230
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  sram:
+    base:
+      fixed: 589.68
+    cells: 34
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  syscon:
+    base:
+      fixed: 18101.47
+    cells: 1062
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  tdc:
+    base:
+      fixed: 23730.12
+    cells: 1439
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  timer:
+    base:
+      fixed: 15683.94
+    cells: 1058
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  tpm:
+    base:
+      fixed: 25165.84
+    cells: 1508
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  tsi:
+    base:
+      fixed: 19617.82
+    cells: 1215
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  typec:
+    base:
+      fixed: 56287.41
+    cells: 3411
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  uart:
+    base:
+      fixed: 11364.34
+    cells: 739
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  ufs:
+    base:
+      fixed: 194483.04
+    cells: 11517
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  usb:
+    base:
+      fixed: 13768.01
+    cells: 892
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  virtio:
+    base:
+      fixed: 40703.57
+    cells: 2467
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+  wdt:
+    base:
+      fixed: 13519.02
+    cells: 897
+    sta: false
+    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)

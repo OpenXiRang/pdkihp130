@@ -18,6 +18,11 @@
 
 `provides`: `tech.sram`, `tech.pad`, `tech.clk`, `tech.pwr`, `tech.flow`.
 
+### PriceABI Calibration
+
+- **Entries**: `96` BSV-emitted modules (`sg13g2_stdcell_typ_1p20V_25C.lib` + Yosys).
+- **Scope**: `sta: false` (pre-STA Liberty-mapped area in `um2`; timing/STA not run).
+
 ### Usage
 
 ```console
