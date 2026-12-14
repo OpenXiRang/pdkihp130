@@ -1,0 +1,14 @@
+platform: ihp-sg13g2
+design: mkRvcoreTop
+toolchain: OpenROAD-flow-scripts (openroad/orfs:latest, Yosys, OpenROAD, KLayout)
+gds_bytes: 46027342
+gds_sha256: d93bd87521652b45e08027818d3a9dddb4c85ff689a1026e8eebdfc17e182152
+klayout_top: mkRvcoreTop
+klayout_cells: 70
+bbox_um:
+- 0.0
+- 0.0
+- 1100.0
+- 1100.0
+wns_ns: 0.0
+tns_ns: 0.0
