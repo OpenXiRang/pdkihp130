@@ -11,8 +11,7 @@ corner:
   pdk: ihp130
   freq_mhz: 80
 sta: true
-note: Real OpenSTA timing + Liberty-mapped area across L4 IPs (80 MHz target) plus
-  full OpenROAD RTL-to-GDSII PnR receipt.
+note: 97 entries measured via Yosys + OpenSTA (97/97 sta:true).
 source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD
   OpenSTA 26Q4
 entries:
@@ -106,16 +105,26 @@ entries:
       OpenROAD OpenSTA 26Q4
   busprobe:
     base:
-      fixed: 22562.37
-    cells: 1432
-    sta: false
-    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+      fixed: 28373.55
+    cells: 1976
+    sta: true
+    wns_ns: 0.0
+    tns_ns: 0.0
+    slack_ns: 6.35
+    fmax_mhz: 162.61
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
+      OpenROAD OpenSTA 26Q4
   cache:
     base:
-      fixed: 22847.57
-    cells: 1549
-    sta: false
-    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+      fixed: 1355707.24
+    cells: 66495
+    sta: true
+    wns_ns: -2.38
+    tns_ns: -18929.268
+    slack_ns: -2.38
+    fmax_mhz: 67.21
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
+      OpenROAD OpenSTA 26Q4
   can:
     base:
       fixed: 113489.0
@@ -745,10 +754,15 @@ entries:
       OpenROAD OpenSTA 26Q4
   qmem:
     base:
-      fixed: 17596.24
-    cells: 1073
-    sta: false
-    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+      fixed: 19366.38
+    cells: 1230
+    sta: true
+    wns_ns: 0.0
+    tns_ns: 0.0
+    slack_ns: 8.673
+    fmax_mhz: 261.3
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
+      OpenROAD OpenSTA 26Q4
   rcu:
     base:
       fixed: 8323.0
@@ -806,16 +820,26 @@ entries:
       OpenROAD OpenSTA 26Q4
   rvcore:
     base:
-      fixed: 282640.62
-    cells: 22032
-    sta: false
-    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+      fixed: 417074.65
+    cells: 36567
+    sta: true
+    wns_ns: 0.0
+    tns_ns: 0.0
+    slack_ns: 5.836
+    fmax_mhz: 150.05
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
+      OpenROAD OpenSTA 26Q4
   rvdbg:
     base:
-      fixed: 19041.75
-    cells: 1103
-    sta: false
-    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+      fixed: 22416.76
+    cells: 1460
+    sta: true
+    wns_ns: 0.0
+    tns_ns: 0.0
+    slack_ns: 8.78
+    fmax_mhz: 268.85
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
+      OpenROAD OpenSTA 26Q4
   rvtrace:
     base:
       fixed: 91259.0
@@ -917,10 +941,15 @@ entries:
       OpenROAD OpenSTA 26Q4
   spis:
     base:
-      fixed: 19951.86
-    cells: 1230
-    sta: false
-    source: sg13g2_stdcell_typ_1p20V_25C.lib + yosys (oss-cad-suite 20260827)
+      fixed: 23116.17
+    cells: 1461
+    sta: true
+    wns_ns: 0.0
+    tns_ns: 0.0
+    slack_ns: 8.784
+    fmax_mhz: 269.11
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
+      OpenROAD OpenSTA 26Q4
   sram:
     base:
       fixed: 4345029.0

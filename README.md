@@ -37,3 +37,5 @@ $ ran build <target> --target pdkihp130
 
 Licensed under [MIT](LICENSE-MIT), [Apache-2.0](LICENSE-APACHE), or [MulanPSL-2.0](LICENSE-MULAN).
 - OpenSTA (`80 MHz`): `91` L4 IPs measured (`sta: true`, WNS/TNS/Fmax); OpenROAD RTL-to-GDSII `mkGpioWrap_16` verified (`1470184` B, `260.0x260.0` um, sha256 `dd88143931d6`).
+
+- Full RTL-to-GDSII PnR receipts (`pnr/gpio/`, `pnr/picorv32/`).

@@ -1,0 +1,14 @@
+platform: ihp-sg13g2
+design: picorv32
+toolchain: OpenROAD-flow-scripts (openroad/orfs:latest, Yosys, OpenROAD, KLayout)
+gds_bytes: 16168212
+gds_sha256: b5e7084d40314b58536a01aade36754e10931131f927b454659bb6ea577c4a74
+klayout_top: picorv32
+klayout_cells: 65
+bbox_um:
+- 0.0
+- 0.0
+- 1000.0
+- 1000.0
+wns_ns: 0.0
+tns_ns: 0.0
