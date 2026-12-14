@@ -1,0 +1,13 @@
+platform: ihp-sg13g2
+design: mkGpioWrap_16
+toolchain: OpenROAD-flow-scripts (openroad/orfs:latest 26Q4-3723-ge545fa7c8a, Yosys
+  0.68+post, KLayout 0.30.14)
+gds_bytes: 1470184
+gds_sha256: dd88143931d67216f19bec95c43fe5948e3172b2c2b06dafc271bed78bbee083
+klayout_top: mkGpioWrap_16
+klayout_cells: 55
+bbox_um:
+- 0.0
+- 0.0
+- 260.0
+- 260.0
