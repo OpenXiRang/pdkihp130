@@ -1,0 +1,12 @@
+export DESIGN_NAME = sram_macro_wrap
+export PLATFORM = ihp-sg13g2
+export VERILOG_FILES = /work/pnr/sram_macro/sram_macro_wrap.v
+export SDC_FILE = /work/pnr/sram_macro/constraint.sdc
+export ADDITIONAL_LEFS = /OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/lef/RM_IHPSG13_1P_64x64_c2_bm_bist.lef
+export ADDITIONAL_GDS = /OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/gds/RM_IHPSG13_1P_64x64_c2_bm_bist.gds
+export ADDITIONAL_TYP_LIBS = /OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/lib/RM_IHPSG13_1P_64x64_c2_bm_bist_typ_1p20V_25C.lib
+export ADDITIONAL_FAST_LIBS = /OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/lib/RM_IHPSG13_1P_64x64_c2_bm_bist_fast_1p32V_m55C.lib
+export ADDITIONAL_SLOW_LIBS = /OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/lib/RM_IHPSG13_1P_64x64_c2_bm_bist_slow_1p08V_125C.lib
+export DIE_AREA = 0 0 920 260
+export CORE_AREA = 30 30 890 230
+export MACRO_PLACE_HALO = 10 10

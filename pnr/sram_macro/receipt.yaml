@@ -1,0 +1,37 @@
+platform: ihp-sg13g2
+design: sram_macro_wrap
+macro: RM_IHPSG13_1P_64x64_c2_bm_bist
+toolchain: OpenROAD-flow-scripts (openroad/orfs:latest 26Q4-3723-ge545fa7c8a, Yosys
+  0.68+post, KLayout 0.30.14)
+gds_bytes: 1854072
+gds_sha256: a708b3eff3e7c6610e6df2727eb1eb0066c465b8bd412d5050d5991f328faa94
+klayout_top: sram_macro_wrap
+klayout_cells: 158
+has_sram_macro_in_gds: true
+bbox_um:
+- 0.0
+- 0.0
+- 920.0
+- 260.0
+lec_status: pass
+klayout_drc_deck: ihp-sg13g2/drc/sg13g2_minimal_drc.py
+klayout_drc_violations: 16
+sta_corners:
+  fast_1p32V_m40C_sram_m55C:
+    mhz: 50.0
+    wns_ns: 0.0
+    tns_ns: 0.0
+    worst_slack_max_ns: 8.03
+    worst_slack_min_ns: 1.86
+  typ_1p20V_25C:
+    mhz: 50.0
+    wns_ns: 0.0
+    tns_ns: 0.0
+    worst_slack_max_ns: 6.79
+    worst_slack_min_ns: 1.8
+  slow_1p08V_125C:
+    mhz: 50.0
+    wns_ns: 0.0
+    tns_ns: 0.0
+    worst_slack_max_ns: 4.6
+    worst_slack_min_ns: 1.68

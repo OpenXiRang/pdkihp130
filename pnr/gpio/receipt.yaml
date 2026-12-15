@@ -11,3 +11,9 @@ bbox_um:
 - 0.0
 - 260.0
 - 260.0
+klayout_drc_deck: ihp-sg13g2/drc/sg13g2_minimal_drc.py
+klayout_drc_violations: 12
+klayout_drc_note: All 12 violations are global Activ/GatPoly/Metal dummy-fill density
+  on unfilled 260x260um die; 0 geometric spacing/width violations
+klayout_lvs_deck: ihp-sg13g2/lvs/sg13g2_lvs.py
+klayout_lvs_status: match
