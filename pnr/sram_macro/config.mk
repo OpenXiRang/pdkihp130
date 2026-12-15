@@ -10,3 +10,4 @@ export ADDITIONAL_SLOW_LIBS = /OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/l
 export DIE_AREA = 0 0 920 260
 export CORE_AREA = 30 30 890 230
 export MACRO_PLACE_HALO = 10 10
+export USE_FILL = 1

@@ -1,19 +1,21 @@
 platform: ihp-sg13g2
 design: mkGpioWrap_16
+use_fill: true
 toolchain: OpenROAD-flow-scripts (openroad/orfs:latest 26Q4-3723-ge545fa7c8a, Yosys
   0.68+post, KLayout 0.30.14)
-gds_bytes: 1470184
-gds_sha256: dd88143931d67216f19bec95c43fe5948e3172b2c2b06dafc271bed78bbee083
+gds_bytes: 1809362
+gds_sha256: 06413286a7a22aac3f9831a6b7beb89cf8c50f387a037560bfe06da46ca3c5ae
 klayout_top: mkGpioWrap_16
-klayout_cells: 55
+klayout_cells: 56
 bbox_um:
 - 0.0
 - 0.0
 - 260.0
 - 260.0
 klayout_drc_deck: ihp-sg13g2/drc/sg13g2_minimal_drc.py
-klayout_drc_violations: 12
-klayout_drc_note: All 12 violations are global Activ/GatPoly/Metal dummy-fill density
-  on unfilled 260x260um die; 0 geometric spacing/width violations
+klayout_drc_violations: 9
+klayout_drc_note: Reduced from 12 to 9 via ORFS USE_FILL=1 (BEOL fill merged into
+  mkGpioWrap_16_DEF_FILL; remaining 9 are AFil.g/g1 and 260x260um small-die metal
+  fill/density checks, 0 geometric spacing/width violations)
 klayout_lvs_deck: ihp-sg13g2/lvs/sg13g2_lvs.py
 klayout_lvs_status: match

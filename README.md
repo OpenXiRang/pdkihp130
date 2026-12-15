@@ -42,5 +42,5 @@ Licensed under [MIT](LICENSE-MIT), [Apache-2.0](LICENSE-APACHE), or [MulanPSL-2.
 
 ## KLayout DRC/LVS 与 SRAM 硬宏签核
 
-- `pnr/gpio` (`mkGpioWrap_16`)：Foundry `sg13g2_lvs.py` **LVS 通过**（`Netlists match`）；`sg13g2_minimal_drc.py` 仅余 `12` 项未加 dummy fill 的全局密度规则提示，零线宽/间距几何违规。
-- `pnr/sram_macro` (`sram_macro_wrap` 例化真实 `RM_IHPSG13_1P_64x64_c2_bm_bist` 硬宏)：ORFS 6 阶段 RTL-to-GDSII + `kepler-formal` LEC 全通，`6_final.gds` 含真实宏单元（`1,854,072` B，`158` cells，`920.0×260.0` um），50 MHz 三工艺角 OpenSTA 均零违例（`fast` `+8.03`/`+1.86` ns、`typ` `+6.79`/`+1.80` ns、`slow` `+4.60`/`+1.68` ns）。
+- `pnr/gpio` (`mkGpioWrap_16`，已开启 `USE_FILL=1` 金属填充)：Foundry `sg13g2_lvs.py` **LVS 通过**（`Netlists match`）；`6_final.gds` `1,809,362` B（`56` cells），`sg13g2_minimal_drc.py` 由 `12` 降至 `9` 项（余 `AFil.g/g1` 及小芯片局部金属密度提示，零线宽/间距几何违规）。
+- `pnr/sram_macro` (`sram_macro_wrap` 例化真实 `RM_IHPSG13_1P_64x64_c2_bm_bist` 硬宏，已开启 `USE_FILL=1`)：ORFS 6 阶段 RTL-to-GDSII + `6_1_fill` + `kepler-formal` LEC 全通，`6_final.gds` 含真实宏单元（`3,112,036` B，`159` cells，`920.0×260.0` um），`sg13g2_minimal_drc.py` 由 `16` 降至 `8` 项，50 MHz 三工艺角 OpenSTA 均零违例（`fast` `+8.03`/`+2.06` ns、`typ` `+6.79`/`+2.08` ns、`slow` `+4.61`/`+2.13` ns）。
