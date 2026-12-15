@@ -1,0 +1,31 @@
+platform: ihp-sg13g2
+design: mkSocMcu
+toolchain: OpenROAD-flow-scripts (openroad/orfs:latest, Yosys, OpenROAD, KLayout)
+gds_bytes: 115411608
+gds_sha256: 8877c3e8b0fa01b47fc16f0ffe8b4514a7d43e42c92220c76f370288b1ed33a7
+klayout_top: mkSocMcu
+klayout_cells: 76
+bbox_um:
+- 0.0
+- 0.0
+- 1800.0
+- 1800.0
+drc_violations: 0
+wns_ns: 0.0
+tns_ns: 0.0
+corners:
+  fast_1p32V_m40C:
+    wns_max_ns: 0.0
+    tns_max_ns: 0.0
+    worst_slack_max_ns: 8.70
+    worst_slack_min_ns: 0.17
+  typ_1p20V_25C:
+    wns_max_ns: 0.0
+    tns_max_ns: 0.0
+    worst_slack_max_ns: 4.66
+    worst_slack_min_ns: 0.27
+  slow_1p08V_125C:
+    wns_max_ns: -2.86
+    tns_max_ns: -1677.62
+    worst_slack_max_ns: -2.86
+    worst_slack_min_ns: 0.42
