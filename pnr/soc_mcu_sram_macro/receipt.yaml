@@ -1,0 +1,53 @@
+platform: ihp-sg13g2
+design: mkSocMcu
+macro: RM_IHPSG13_1P_256x64_c2_bm_bist
+use_fill: true
+toolchain: OpenROAD-flow-scripts (openroad/orfs:latest 26Q4-3723-ge545fa7c8a, Yosys 0.68+post, KLayout pya)
+gds_bytes: 116042288
+gds_sha256: 5c1f90a12904dd3e5331b03a626daa99c3099f63116b6e473226f6d128aeb95c
+klayout_top: mkSocMcu
+klayout_cells: 210
+has_sram_macro_in_gds: true
+bbox_um:
+- 0.0
+- 0.0
+- 2100.0
+- 2100.0
+lec_status: pass
+ir_drop:
+  vdd_worst_mv: 1.25
+  vdd_pct: 0.10
+  vss_worst_mv: 1.43
+  vss_pct: 0.12
+klayout_drc_deck: ihp-sg13g2/drc/sg13g2_minimal_drc.py
+klayout_drc_violations: 26
+klayout_drc_categories:
+  M2.j/k: 1
+  M3.j/k: 1
+  M4.j/k: 1
+  M5.j/k: 1
+  M2Fil.h/k: 9
+  M3Fil.h/k: 9
+  M4Fil.h/k: 3
+  M5Fil.h/k: 1
+klayout_lvs_status: cdl_pin_mismatch
+klayout_lvs_note: "6_final.cdl generated cleanly; Foundry sg13g2_lvs.py stopped on RM_IHPSG13_1P_256x64_c2_bm_bist CDL/LEF pin-count mismatch (322 vs 323, VDDARRAY! power pin)."
+sta_corners:
+  fast_1p32V_m40C_sram_m55C:
+    mhz: 50.0
+    wns_max_ns: 0.0
+    tns_max_ns: 0.0
+    worst_slack_max_ns: 3.79
+    worst_slack_min_ns: 0.17
+  typ_1p20V_25C:
+    mhz: 50.0
+    wns_max_ns: 0.0
+    tns_max_ns: 0.0
+    worst_slack_max_ns: 1.53
+    worst_slack_min_ns: 0.26
+  slow_1p08V_125C:
+    mhz: 50.0
+    wns_max_ns: -3.89
+    tns_max_ns: -2909.08
+    worst_slack_max_ns: -3.89
+    worst_slack_min_ns: 0.41
