@@ -1,0 +1,10 @@
+library (pdkihp130_ring_osc) {
+  cell (pdkihp130_ring_osc) {
+    pg_pin (VDD) { pg_type : primary_power; }
+    pg_pin (VSS) { pg_type : primary_ground; }
+    pin (en) { direction : input; }
+    pin (trim_0) { direction : input; }
+    pin (trim_1) { direction : input; }
+    pin (osc_out) { direction : output; }
+  }
+}

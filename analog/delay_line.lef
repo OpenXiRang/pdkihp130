@@ -1,0 +1,41 @@
+VERSION 5.8 ;
+MACRO pdkihp130_delay_line
+  CLASS BLOCK ;
+  SIZE 10.0 BY 10.0 ;
+  PIN clk_in
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END clk_in
+  PIN tune_0
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END tune_0
+  PIN tune_1
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END tune_1
+  PIN tap_0
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END tap_0
+  PIN tap_1
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END tap_1
+  PIN tap_2
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END tap_2
+  PIN tap_3
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END tap_3
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+  END VSS
+END pdkihp130_delay_line

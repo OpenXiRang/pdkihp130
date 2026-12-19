@@ -2,38 +2,26 @@ platform: ihp-sg13g2
 design: sram_macro_wrap
 macro: RM_IHPSG13_1P_64x64_c2_bm_bist
 use_fill: true
-toolchain: OpenROAD-flow-scripts (openroad/orfs:latest 26Q4-3723-ge545fa7c8a, Yosys
-  0.68+post, KLayout 0.30.14)
-gds_bytes: 3112036
-gds_sha256: 18e4a8113ee3c2db39ecdc581f18f7d31613bccd18813b43e3a3a70b74d6ec63
+die_area_um: [0.0, 0.0, 920.0, 840.0]
+toolchain: OpenROAD-flow-scripts (openroad/orfs:latest 26Q4-3723-ge545fa7c8a, Yosys 0.68+post, KLayout 0.30.14)
+gds_sha256: 3575d28fe6618a95e0f911d147e780f81de7acfa679835dd7307be04f64540ff
 klayout_top: sram_macro_wrap
-klayout_cells: 159
 has_sram_macro_in_gds: true
-bbox_um:
-- 0.0
-- 0.0
-- 920.0
-- 260.0
 lec_status: pass
 klayout_drc_deck: ihp-sg13g2/drc/sg13g2_minimal_drc.py
-klayout_drc_violations: 8
-klayout_drc_note: Reduced from 16 to 8 via ORFS USE_FILL=1 (BEOL metal fill merged)
+klayout_drc_violations: 0
+klayout_drc_note: 0 violations (down from 8 via 920x840um USE_FILL=1 + vectorized M2:filler 10/22 raising M2 density 34.77% -> 38.87%)
 sta_corners:
-  fast_1p32V_m40C_sram_m55C:
-    mhz: 50.0
-    wns_ns: 0.0
-    tns_ns: 0.0
-    worst_slack_max_ns: 8.03
-    worst_slack_min_ns: 2.06
-  typ_1p20V_25C:
-    mhz: 50.0
-    wns_ns: 0.0
-    tns_ns: 0.0
-    worst_slack_max_ns: 6.79
-    worst_slack_min_ns: 2.08
-  slow_1p08V_125C:
-    mhz: 50.0
-    wns_ns: 0.0
-    tns_ns: 0.0
-    worst_slack_max_ns: 4.61
-    worst_slack_min_ns: 2.13
+  fast_1p32V_m40C_sram_m55C: { worst_slack_max_ns: 7.99, worst_slack_min_ns: 1.76, tns_ns: 0.0 }
+  typ_1p20V_25C:             { worst_slack_max_ns: 6.73, worst_slack_min_ns: 1.69, tns_ns: 0.0 }
+  slow_1p08V_125C:           { worst_slack_max_ns: 4.50, worst_slack_min_ns: 1.56, tns_ns: 0.0 }
+psm_static_ir_drop:
+  vdd_worst_mv: 0.673
+  vdd_pct: 0.056
+  vss_worst_mv: 0.588
+  vss_pct: 0.049
+  limit_pct: 5.0
+gls_sdf:
+  tool: iverilog -g2012 -gspecify
+  functional: PASS (rdata=deadbeefcafebabe)
+  sdf_parser_note: iverilog rejects OpenSTA bus-bit IOPATH syntax (A_DOUT[0]) in sram_*.sdf; SDF files exported across fast/typ/slow corners (377 KB each)

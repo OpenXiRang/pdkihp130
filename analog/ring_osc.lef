@@ -1,0 +1,29 @@
+VERSION 5.8 ;
+MACRO pdkihp130_ring_osc
+  CLASS BLOCK ;
+  SIZE 10.0 BY 10.0 ;
+  PIN en
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END en
+  PIN trim_0
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END trim_0
+  PIN trim_1
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END trim_1
+  PIN osc_out
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END osc_out
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+  END VSS
+END pdkihp130_ring_osc

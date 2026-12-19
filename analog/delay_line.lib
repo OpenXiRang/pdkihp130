@@ -1,0 +1,13 @@
+library (pdkihp130_delay_line) {
+  cell (pdkihp130_delay_line) {
+    pg_pin (VDD) { pg_type : primary_power; }
+    pg_pin (VSS) { pg_type : primary_ground; }
+    pin (clk_in) { direction : input; }
+    pin (tune_0) { direction : input; }
+    pin (tune_1) { direction : input; }
+    pin (tap_0) { direction : output; }
+    pin (tap_1) { direction : output; }
+    pin (tap_2) { direction : output; }
+    pin (tap_3) { direction : output; }
+  }
+}

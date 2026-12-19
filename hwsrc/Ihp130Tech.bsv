@@ -105,4 +105,47 @@ module mkIhp130Pwr(TechPwrIfc);
   method Bool pwrAck = ackR;
 endmodule
 
+
+module mkIhp130DelayLine(TechDelayLineIfc#(taps))
+    provisos (Add#(1, _a, taps), Add#(1, _b, TLog#(taps)));
+  Reg#(Bit#(TLog#(taps))) codeR <- mkReg(0);
+  method Action tuneFine(Bit#(TLog#(taps)) code);
+    codeR <= code;
+  endmethod
+  method Bit#(taps) sampleThermometer;
+    Bit#(taps) m = 0;
+    for (Integer i = 0; i < valueOf(taps); i = i + 1)
+      if (fromInteger(i) <= codeR) m[i] = 1'b1;
+    return m;
+  endmethod
+endmodule
+
+module mkIhp130RingOsc(TechRingOscIfc#(stages))
+    provisos (Add#(3, _a, stages));
+  Reg#(Bool) enR <- mkReg(False);
+  Reg#(Bit#(4)) trimR <- mkReg(0);
+  Reg#(Bit#(1)) oscR <- mkReg(0);
+  Reg#(Bit#(16)) cntR <- mkReg(0);
+  rule step (enR);
+    oscR <= ~oscR;
+    cntR <= cntR + 1;
+  endrule
+  method Action enable(Bool en, Bit#(4) trim);
+    enR <= en;
+    trimR <= trim;
+  endmethod
+  method Bit#(1) rawOscBit = oscR;
+  method Bit#(16) edgeCountSnapshot = cntR;
+endmodule
+
+module mkIhp130PowerStage(TechPowerStageIfc#(phases))
+    provisos (Add#(1, _a, phases));
+  Reg#(Bit#(phases)) maskR <- mkReg(0);
+  method Action driveThermometer(Bit#(phases) activeMask);
+    maskR <= activeMask;
+  endmethod
+  method Bool voutLowComp = (maskR == 0);
+  method Bool overCurrentFault = False;
+endmodule
+
 endpackage

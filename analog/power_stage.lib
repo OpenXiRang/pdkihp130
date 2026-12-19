@@ -1,0 +1,12 @@
+library (pdkihp130_power_stage) {
+  cell (pdkihp130_power_stage) {
+    pg_pin (VDD) { pg_type : primary_power; }
+    pg_pin (VSS) { pg_type : primary_ground; }
+    pin (ph_0) { direction : input; }
+    pin (ph_1) { direction : input; }
+    pin (ph_2) { direction : input; }
+    pin (ph_3) { direction : input; }
+    pin (vout_low) { direction : output; }
+    pin (oc_fault) { direction : output; }
+  }
+}

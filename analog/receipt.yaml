@@ -1,0 +1,20 @@
+target: pdkihp130
+capability: tech.analog.stdcell_synth
+xr_tech_003_parity:
+  delay_line: PASS
+  ring_osc: PASS
+  power_stage: PASS
+ngspice_bsim4:
+  tool: ngspice-45.2 (KLU)
+  model_note: generic 130nm BSIM4 level=54 v4.8.2 characterization card (ORFS ships CDL without foundry .lib.spice)
+  delay_line_ps: [138.6, 316.3, 473.4]
+  delay_monotonic: true
+  ring_osc_5stg_period_ns: 1.4122
+  ring_osc_5stg_freq_mhz: 708.1
+  dldo_4ph_vout_nom_v: 1.7951
+  dldo_4ph_vout_min_v: 1.7822
+  dldo_4ph_droop_pct: 0.72
+klayout_lvs_digital_ref:
+  macro: mkGpioWrap_16
+  deck: sg13g2_lvs.py (ORFS ihp-sg13g2)
+  note: 0 M(E) logic errors; decap filler cells cause top-level mismatch flag without LVS decap-ignore

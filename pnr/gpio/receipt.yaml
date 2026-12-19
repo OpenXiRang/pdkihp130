@@ -1,21 +1,27 @@
 platform: ihp-sg13g2
 design: mkGpioWrap_16
 use_fill: true
-toolchain: OpenROAD-flow-scripts (openroad/orfs:latest 26Q4-3723-ge545fa7c8a, Yosys
-  0.68+post, KLayout 0.30.14)
-gds_bytes: 1809362
-gds_sha256: 06413286a7a22aac3f9831a6b7beb89cf8c50f387a037560bfe06da46ca3c5ae
+die_area_um: [0.0, 0.0, 840.0, 840.0]
+toolchain: OpenROAD-flow-scripts (openroad/orfs:latest 26Q4-3723-ge545fa7c8a, Yosys 0.68+post, KLayout 0.30.14)
+gds_bytes: 11870472
+gds_sha256: e5eaed6346481e2d19a90989019e1bff146f7a7586993e69850e5c5be6031d70
 klayout_top: mkGpioWrap_16
-klayout_cells: 56
-bbox_um:
-- 0.0
-- 0.0
-- 260.0
-- 260.0
 klayout_drc_deck: ihp-sg13g2/drc/sg13g2_minimal_drc.py
-klayout_drc_violations: 9
-klayout_drc_note: Reduced from 12 to 9 via ORFS USE_FILL=1 (BEOL fill merged into
-  mkGpioWrap_16_DEF_FILL; remaining 9 are AFil.g/g1 and 260x260um small-die metal
-  fill/density checks, 0 geometric spacing/width violations)
+klayout_drc_violations: 0
+klayout_drc_note: 0 violations (down from 9 via 840x840um die + USE_FILL=1)
 klayout_lvs_deck: ihp-sg13g2/lvs/sg13g2_lvs.py
 klayout_lvs_status: match
+sta_corners:
+  fast_1p32V_m40C: { worst_slack_max_ns: 6.39, worst_slack_min_ns: 0.17, tns_ns: 0.0 }
+  typ_1p20V_25C:   { worst_slack_max_ns: 5.79, worst_slack_min_ns: 0.27, tns_ns: 0.0 }
+  slow_1p08V_125C: { worst_slack_max_ns: 4.82, worst_slack_min_ns: 0.44, tns_ns: 0.0 }
+psm_static_ir_drop:
+  vdd_worst_mv: 0.935
+  vdd_pct: 0.078
+  vss_worst_mv: 0.889
+  vss_pct: 0.074
+  limit_pct: 5.0
+gls_sdf:
+  tool: iverilog -g2012 -gspecify (sg13g2_udp_sim.v + sanitized sg13g2_stdcell_sim.v)
+  corners: { fast: PASS, typ: PASS, slow: PASS }
+  note: dir=00ff out=003c across RTL, fast, typ, and slow SDF corners
