@@ -16,6 +16,8 @@ provides:
 - tech.pad
 - tech.clk
 - tech.pwr
+- tech.phy.oversample
+- tech.analog.stdcell_synth
 - tech.flow
 deps:
   xrabi: ^0.1
