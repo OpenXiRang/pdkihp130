@@ -11,9 +11,8 @@ corner:
   pdk: ihp130
   freq_mhz: 80
 sta: true
-note: 109 entries measured via Yosys + OpenSTA (109/109 sta:true).
-source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD
-  OpenSTA 26Q4
+note: 119 entries measured via Yosys + OpenSTA (119/119 sta:true).
+source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
 entries:
   aclint:
     base:
@@ -24,8 +23,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 3.618
     fmax_mhz: 112.59
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   acpi:
     base:
       fixed: 14134.0
@@ -35,8 +33,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 6.174
     fmax_mhz: 158.08
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   adc:
     base:
       fixed: 6826.0
@@ -46,8 +43,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 6.472
     fmax_mhz: 165.89
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   ainfo:
     base:
       fixed: 198.0
@@ -57,8 +53,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 7.11
     fmax_mhz: 185.53
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   alerthdl:
     base:
       fixed: 6889.0
@@ -68,8 +63,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 6.069
     fmax_mhz: 155.5
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   amba:
     base:
       fixed: 7830.91
@@ -79,8 +73,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 10.36
     fmax_mhz: 467.29
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   apic:
     base:
       fixed: 100035.0
@@ -90,8 +83,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.309
     fmax_mhz: 139.06
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   aplic:
     base:
       fixed: 122398.0
@@ -101,8 +93,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 4.449
     fmax_mhz: 124.21
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   audio:
     base:
       fixed: 23986.0
@@ -112,8 +103,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.688
     fmax_mhz: 146.8
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   avalon:
     base:
       fixed: 7640.44
@@ -123,8 +113,17 @@ entries:
     tns_ns: 0.0
     slack_ns: 8.2
     fmax_mhz: 232.56
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
+  blitter:
+    base:
+      fixed: 9144.12
+    cells: 704
+    sta: true
+    wns_ns: 0.0
+    tns_ns: 0.0
+    slack_ns: 8.39
+    fmax_mhz: 243.31
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys + OpenROAD OpenSTA 26Q4
   bridge:
     base:
       fixed: 24294.7
@@ -134,8 +133,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 8.48
     fmax_mhz: 248.76
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   busprobe:
     base:
       fixed: 28373.55
@@ -145,8 +143,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 6.35
     fmax_mhz: 162.61
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   cache:
     base:
       fixed: 1355707.24
@@ -156,8 +153,7 @@ entries:
     tns_ns: -18929.268
     slack_ns: -2.38
     fmax_mhz: 67.21
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   can:
     base:
       fixed: 113489.0
@@ -167,8 +163,17 @@ entries:
     tns_ns: -103.91
     slack_ns: -0.308
     fmax_mhz: 78.08
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
+  canxl:
+    base:
+      fixed: 1213.76
+    cells: 86
+    sta: true
+    wns_ns: 0.0
+    tns_ns: 0.0
+    slack_ns: 11.21
+    fmax_mhz: 775.19
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys + OpenROAD OpenSTA 26Q4
   cohdir:
     base:
       fixed: 44504.43
@@ -178,8 +183,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 9.13
     fmax_mhz: 296.74
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   cordic:
     base:
       fixed: 38090.0
@@ -189,8 +193,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 4.756
     fmax_mhz: 129.13
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   crc:
     base:
       fixed: 27490.0
@@ -200,8 +203,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 1.775
     fmax_mhz: 93.24
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   crypto:
     base:
       fixed: 703381.0
@@ -211,8 +213,7 @@ entries:
     tns_ns: -46403.77
     slack_ns: -35.89
     fmax_mhz: 20.67
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   cvfpu:
     base:
       fixed: 67537.0
@@ -222,8 +223,7 @@ entries:
     tns_ns: -7.82
     slack_ns: -0.396
     fmax_mhz: 77.54
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   cxl:
     base:
       fixed: 74615.0
@@ -233,8 +233,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 4.987
     fmax_mhz: 133.1
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   dac:
     base:
       fixed: 18511.0
@@ -244,8 +243,17 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.156
     fmax_mhz: 136.17
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
+  dcls:
+    base:
+      fixed: 5468.3
+    cells: 320
+    sta: true
+    wns_ns: 0.0
+    tns_ns: 0.0
+    slack_ns: 10.74
+    fmax_mhz: 568.18
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys + OpenROAD OpenSTA 26Q4
   ddrc:
     base:
       fixed: 24620.0
@@ -255,8 +263,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 6.445
     fmax_mhz: 165.15
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   dma:
     base:
       fixed: 31634.0
@@ -266,8 +273,17 @@ entries:
     tns_ns: 0.0
     slack_ns: 3.639
     fmax_mhz: 112.85
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
+  dsi:
+    base:
+      fixed: 943.49
+    cells: 65
+    sta: true
+    wns_ns: 0.0
+    tns_ns: 0.0
+    slack_ns: 12.0
+    fmax_mhz: 2000.0
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys + OpenROAD OpenSTA 26Q4
   dvp:
     base:
       fixed: 44348.0
@@ -277,8 +293,17 @@ entries:
     tns_ns: 0.0
     slack_ns: 3.321
     fmax_mhz: 108.94
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
+  edp:
+    base:
+      fixed: 1652.84
+    cells: 111
+    sta: true
+    wns_ns: 0.0
+    tns_ns: 0.0
+    slack_ns: 11.36
+    fmax_mhz: 877.19
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys + OpenROAD OpenSTA 26Q4
   efuse:
     base:
       fixed: 48862.0
@@ -288,8 +313,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.758
     fmax_mhz: 148.32
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   ela:
     base:
       fixed: 101857.0
@@ -299,8 +323,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.861
     fmax_mhz: 150.63
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   erouter:
     base:
       fixed: 1583654.0
@@ -310,8 +333,7 @@ entries:
     tns_ns: -13215.69
     slack_ns: -45.0
     fmax_mhz: 17.39
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   espi:
     base:
       fixed: 61942.0
@@ -321,8 +343,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.528
     fmax_mhz: 143.43
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   eswitch:
     base:
       fixed: 596560.0
@@ -332,8 +353,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 0.056
     fmax_mhz: 80.36
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   eth:
     base:
       fixed: 254918.0
@@ -343,8 +363,8 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.291
     fmax_mhz: 138.72
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4 (mkEthWrap_64 bufWords=64)
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
+      (mkEthWrap_64 bufWords=64)
   etherbone:
     base:
       fixed: 104350.0
@@ -354,8 +374,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.587
     fmax_mhz: 144.65
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   evunit:
     base:
       fixed: 12810.0
@@ -365,8 +384,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.495
     fmax_mhz: 142.76
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   fec:
     base:
       fixed: 34907.0
@@ -376,8 +394,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.898
     fmax_mhz: 151.47
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   fft:
     base:
       fixed: 284879.0
@@ -387,8 +404,7 @@ entries:
     tns_ns: -2776.88
     slack_ns: -3.886
     fmax_mhz: 61.03
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   fir:
     base:
       fixed: 320933.0
@@ -398,8 +414,7 @@ entries:
     tns_ns: -217.79
     slack_ns: -0.983
     fmax_mhz: 74.17
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   gic:
     base:
       fixed: 46302.0
@@ -409,8 +424,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 1.597
     fmax_mhz: 91.72
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   gpio:
     base:
       fixed: 13759.0
@@ -420,8 +434,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.918
     fmax_mhz: 151.93
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   gzip:
     base:
       fixed: 2889260.0
@@ -431,8 +444,7 @@ entries:
     tns_ns: -9997096.0
     slack_ns: -601.545
     fmax_mhz: 1.63
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   hda:
     base:
       fixed: 12971.0
@@ -442,8 +454,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.681
     fmax_mhz: 146.65
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   hdmi:
     base:
       fixed: 19766.0
@@ -453,8 +464,17 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.957
     fmax_mhz: 152.84
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
+  hrpwm:
+    base:
+      fixed: 2142.54
+    cells: 177
+    sta: true
+    wns_ns: 0.0
+    tns_ns: 0.0
+    slack_ns: 11.04
+    fmax_mhz: 684.93
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys + OpenROAD OpenSTA 26Q4
   hwpe:
     base:
       fixed: 65855.0
@@ -464,8 +484,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.86
     fmax_mhz: 150.6
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   hyperbus:
     base:
       fixed: 107024.0
@@ -475,8 +494,7 @@ entries:
     tns_ns: -946.95
     slack_ns: -1.907
     fmax_mhz: 69.41
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   i2c:
     base:
       fixed: 15134.0
@@ -486,8 +504,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 6.396
     fmax_mhz: 163.83
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   imsic:
     base:
       fixed: 18155.0
@@ -497,8 +514,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.327
     fmax_mhz: 139.41
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   iommu:
     base:
       fixed: 22881.0
@@ -508,8 +524,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.346
     fmax_mhz: 139.78
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   iopmp:
     base:
       fixed: 63381.0
@@ -519,8 +534,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.699
     fmax_mhz: 147.04
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   ipmi:
     base:
       fixed: 13044.0
@@ -530,8 +544,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.601
     fmax_mhz: 144.95
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   iso7816:
     base:
       fixed: 8976.0
@@ -541,8 +554,17 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.269
     fmax_mhz: 138.29
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
+  isp:
+    base:
+      fixed: 1277.34
+    cells: 72
+    sta: true
+    wns_ns: 0.0
+    tns_ns: 0.0
+    slack_ns: 11.82
+    fmax_mhz: 1470.59
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys + OpenROAD OpenSTA 26Q4
   jesd204:
     base:
       fixed: 13971.0
@@ -552,8 +574,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 6.889
     fmax_mhz: 178.22
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   jpeg:
     base:
       fixed: 173932.0
@@ -563,8 +584,7 @@ entries:
     tns_ns: -5323.4
     slack_ns: -74.065
     fmax_mhz: 11.55
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   keymgr:
     base:
       fixed: 28555.0
@@ -574,8 +594,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.865
     fmax_mhz: 150.72
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   lcctrl:
     base:
       fixed: 9112.0
@@ -585,8 +604,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 6.323
     fmax_mhz: 161.89
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   lcdc:
     base:
       fixed: 23215.0
@@ -596,8 +614,17 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.588
     fmax_mhz: 144.68
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
+  lpddr4:
+    base:
+      fixed: 604.16
+    cells: 40
+    sta: true
+    wns_ns: 0.0
+    tns_ns: 0.0
+    slack_ns: 11.55
+    fmax_mhz: 1052.63
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys + OpenROAD OpenSTA 26Q4
   lpic:
     base:
       fixed: 26282.0
@@ -607,8 +634,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.238
     fmax_mhz: 137.7
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   mbox:
     base:
       fixed: 5830.0
@@ -618,8 +644,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 6.351
     fmax_mhz: 162.63
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   mil1553:
     base:
       fixed: 21907.0
@@ -629,8 +654,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.634
     fmax_mhz: 145.65
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   mipi:
     base:
       fixed: 17937.0
@@ -640,8 +664,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 6.029
     fmax_mhz: 154.54
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   nand:
     base:
       fixed: 4398.0
@@ -651,8 +674,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 6.646
     fmax_mhz: 170.82
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   noc:
     base:
       fixed: 115341.98
@@ -662,8 +684,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 3.15
     fmax_mhz: 106.95
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   npu:
     base:
       fixed: 618848.0
@@ -673,8 +694,7 @@ entries:
     tns_ns: -2428.01
     slack_ns: -6.206
     fmax_mhz: 53.46
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   nvme:
     base:
       fixed: 198833.0
@@ -684,8 +704,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.154
     fmax_mhz: 136.13
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   obi:
     base:
       fixed: 7562.42
@@ -695,8 +714,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 9.72
     fmax_mhz: 359.71
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   onew:
     base:
       fixed: 9631.0
@@ -706,8 +724,17 @@ entries:
     tns_ns: 0.0
     slack_ns: 6.488
     fmax_mhz: 166.33
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
+  opi:
+    base:
+      fixed: 28831.99
+    cells: 2471
+    sta: true
+    wns_ns: 0.0
+    tns_ns: 0.0
+    slack_ns: 9.97
+    fmax_mhz: 395.26
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys + OpenROAD OpenSTA 26Q4
   otbn:
     base:
       fixed: 90813.0
@@ -717,8 +744,7 @@ entries:
     tns_ns: -18.91
     slack_ns: -1.8
     fmax_mhz: 69.93
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   pattgen:
     base:
       fixed: 16010.0
@@ -728,8 +754,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.56
     fmax_mhz: 144.09
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   pcie:
     base:
       fixed: 83667.0
@@ -739,8 +764,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 0.138
     fmax_mhz: 80.89
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   pflash:
     base:
       fixed: 8832.0
@@ -750,8 +774,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.305
     fmax_mhz: 138.99
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   pinmux:
     base:
       fixed: 34156.0
@@ -761,8 +784,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.263
     fmax_mhz: 138.18
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   pmu:
     base:
       fixed: 12478.0
@@ -772,8 +794,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 6.111
     fmax_mhz: 156.52
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   ps2:
     base:
       fixed: 11826.0
@@ -783,8 +804,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 6.483
     fmax_mhz: 166.2
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   puf:
     base:
       fixed: 65583.0
@@ -794,8 +814,7 @@ entries:
     tns_ns: -263.34
     slack_ns: -1.056
     fmax_mhz: 73.77
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   pwm:
     base:
       fixed: 19164.0
@@ -805,8 +824,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 6.136
     fmax_mhz: 157.13
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   qei:
     base:
       fixed: 17846.0
@@ -816,8 +834,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.773
     fmax_mhz: 148.65
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   qmem:
     base:
       fixed: 19366.38
@@ -827,8 +844,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 8.673
     fmax_mhz: 261.3
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   rcu:
     base:
       fixed: 8323.0
@@ -838,8 +854,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 6.463
     fmax_mhz: 165.65
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   rng:
     base:
       fixed: 7933.0
@@ -849,8 +864,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.533
     fmax_mhz: 143.53
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   rocc:
     base:
       fixed: 18703.0
@@ -860,8 +874,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.574
     fmax_mhz: 144.38
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   rom:
     base:
       fixed: 430.0
@@ -871,8 +884,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 9.212
     fmax_mhz: 304.14
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   rtc:
     base:
       fixed: 19661.0
@@ -882,8 +894,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 6.097
     fmax_mhz: 156.18
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   rvcore:
     base:
       fixed: 417074.65
@@ -893,8 +904,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.836
     fmax_mhz: 150.05
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   rvdbg:
     base:
       fixed: 22416.76
@@ -904,8 +914,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 8.78
     fmax_mhz: 268.85
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   rvtrace:
     base:
       fixed: 91259.0
@@ -915,8 +924,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.639
     fmax_mhz: 145.75
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   sata:
     base:
       fixed: 15720.0
@@ -926,8 +934,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.624
     fmax_mhz: 145.43
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   scsi:
     base:
       fixed: 182039.0
@@ -937,8 +944,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.76
     fmax_mhz: 148.37
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   sdhci:
     base:
       fixed: 407991.0
@@ -948,8 +954,7 @@ entries:
     tns_ns: -993316.31
     slack_ns: -253.798
     fmax_mhz: 3.76
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   sdram:
     base:
       fixed: 16571.0
@@ -959,8 +964,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 6.64
     fmax_mhz: 170.65
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   serdes:
     base:
       fixed: 12068.0
@@ -970,8 +974,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 6.305
     fmax_mhz: 161.42
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   simdev:
     base:
       fixed: 23106.0
@@ -981,8 +984,17 @@ entries:
     tns_ns: 0.0
     slack_ns: 4.032
     fmax_mhz: 118.09
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
+  sinc3:
+    base:
+      fixed: 18746.38
+    cells: 1200
+    sta: true
+    wns_ns: 0.0
+    tns_ns: 0.0
+    slack_ns: 7.08
+    fmax_mhz: 184.5
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys + OpenROAD OpenSTA 26Q4
   spacewire:
     base:
       fixed: 6819.0
@@ -992,8 +1004,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 6.358
     fmax_mhz: 162.81
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   spi:
     base:
       fixed: 27305.0
@@ -1003,8 +1014,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 6.391
     fmax_mhz: 163.69
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   spis:
     base:
       fixed: 23116.17
@@ -1014,8 +1024,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 8.784
     fmax_mhz: 269.11
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   sram:
     base:
       fixed: 4345029.0
@@ -1025,8 +1034,7 @@ entries:
     tns_ns: -1245754.75
     slack_ns: -38.628
     fmax_mhz: 19.56
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   syscon:
     base:
       fixed: 18046.0
@@ -1036,8 +1044,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.363
     fmax_mhz: 140.11
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   tdc:
     base:
       fixed: 25235.0
@@ -1047,8 +1054,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.987
     fmax_mhz: 153.54
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   tilelink:
     base:
       fixed: 63.5
@@ -1058,8 +1064,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 12.13
     fmax_mhz: 2702.7
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   timer:
     base:
       fixed: 16406.0
@@ -1069,8 +1074,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.723
     fmax_mhz: 147.56
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   tpm:
     base:
       fixed: 10972.0
@@ -1080,8 +1084,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.187
     fmax_mhz: 136.74
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   tsi:
     base:
       fixed: 19732.0
@@ -1091,8 +1094,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.898
     fmax_mhz: 151.47
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   typec:
     base:
       fixed: 56096.0
@@ -1102,8 +1104,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 4.64
     fmax_mhz: 127.23
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   uart:
     base:
       fixed: 24150.0
@@ -1113,8 +1114,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 6.241
     fmax_mhz: 159.77
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   ucie:
     base:
       fixed: 24113.26
@@ -1124,8 +1124,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.42
     fmax_mhz: 141.24
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   ufs:
     base:
       fixed: 194803.0
@@ -1135,8 +1134,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 4.797
     fmax_mhz: 129.82
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   usb:
     base:
       fixed: 43948.0
@@ -1146,8 +1144,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 6.534
     fmax_mhz: 167.62
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   virtio:
     base:
       fixed: 40699.0
@@ -1157,8 +1154,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 4.65
     fmax_mhz: 127.39
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   wdt:
     base:
       fixed: 13713.0
@@ -1168,8 +1164,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.681
     fmax_mhz: 146.65
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   wishbone:
     base:
       fixed: 141.52
@@ -1179,8 +1174,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 12.02
     fmax_mhz: 2083.33
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   xbar:
     base:
       fixed: 25413.7
@@ -1190,8 +1184,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 9.67
     fmax_mhz: 353.36
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   xrabi:
     base:
       fixed: 2786.92
@@ -1201,8 +1194,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 12.06
     fmax_mhz: 2272.73
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   xrchan:
     base:
       fixed: 7084.93
@@ -1212,5 +1204,4 @@ entries:
     tns_ns: 0.0
     slack_ns: 10.23
     fmax_mhz: 440.53
-    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
