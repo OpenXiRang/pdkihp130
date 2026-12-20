@@ -11,6 +11,8 @@ klayout_drc_violations: 0
 klayout_drc_note: 0 violations (down from 9 via 840x840um die + USE_FILL=1)
 klayout_lvs_deck: ihp-sg13g2/lvs/sg13g2_lvs.py
 klayout_lvs_status: match
+klayout_lvs_verdict: "INFO : Congratulations! Netlists match."
+klayout_lvs_note: "openroad write_cdl -include_fillers includes all 48015 sg13g2_decap_* cells (47678 decap_8 + 341 decap_4); 0 unmatched cells/nets"
 sta_corners:
   fast_1p32V_m40C: { worst_slack_max_ns: 6.39, worst_slack_min_ns: 0.17, tns_ns: 0.0 }
   typ_1p20V_25C:   { worst_slack_max_ns: 5.79, worst_slack_min_ns: 0.27, tns_ns: 0.0 }

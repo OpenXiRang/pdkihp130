@@ -6,8 +6,12 @@ xr_tech_003_parity:
   power_stage: PASS
 ngspice_bsim4:
   tool: ngspice-45.2 (KLU)
-  model_note: generic 130nm BSIM4 level=54 v4.8.2 characterization card (ORFS ships CDL without foundry .lib.spice)
-  delay_line_ps: [138.6, 316.3, 473.4]
+  model_note: generic 130nm BSIM4 level=54 v4.8.2 characterization card (ORFS ships CDL without foundry
+    .lib.spice)
+  delay_line_ps:
+  - 138.6
+  - 316.3
+  - 473.4
   delay_monotonic: true
   ring_osc_5stg_period_ns: 1.4122
   ring_osc_5stg_freq_mhz: 708.1
@@ -17,4 +21,6 @@ ngspice_bsim4:
 klayout_lvs_digital_ref:
   macro: mkGpioWrap_16
   deck: sg13g2_lvs.py (ORFS ihp-sg13g2)
-  note: 0 M(E) logic errors; decap filler cells cause top-level mismatch flag without LVS decap-ignore
+  cdl_export: openroad write_cdl -masters sg13g2_stdcell.cdl -include_fillers (47678 decap_8 + 341 decap_4)
+  status: PASS
+  verdict: 'INFO : Congratulations! Netlists match.'
