@@ -16,6 +16,7 @@ provides:
 - tech.pad
 - tech.clk
 - tech.pwr
+- tech.phy
 - tech.phy.oversample
 - tech.analog.stdcell_synth
 - tech.flow

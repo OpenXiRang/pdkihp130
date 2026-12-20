@@ -7,10 +7,12 @@ import Ihp130Tech::*;
 
 (* synthesize *)
 module mkIhp130TechTb(Empty);
-  TechSramIfc#(8, 32) sram <- mkIhp130Sram(16);
-  TechPadIfc#(4)      pad  <- mkIhp130Pad;
-  TechClkIfc          clk  <- mkIhp130Clk(2);
-  TechPwrIfc          pwr  <- mkIhp130Pwr;
+  TechSramIfc#(8, 32)     sram   <- mkIhp130Sram(16);
+  TechPadIfc#(4)          pad    <- mkIhp130Pad;
+  TechClkIfc              clk    <- mkIhp130Clk(2);
+  TechPwrIfc              pwr    <- mkIhp130Pwr;
+  TechPhyIfc              phy    <- mkIhp130Phy;
+  TechPhyGroupIfc#(2, 10) serdes <- mkIhp130SerdesPma(1);
 
   Reg#(Bit#(4)) st <- mkReg(0);
 
@@ -28,16 +30,30 @@ module mkIhp130TechTb(Empty);
     pad.drive(pctl, 4'h5);
     clk.setDiv(4, False);
     pwr.ctrl(True, False, False);
+    phy.laneCtrl(True, True, 0);
 
-    if (st == 0)
+    if (st == 0) begin
+      serdes.laneCtrl(True, True, 3'd2, 2'b11);
+      serdes.txSym({10'h0FA, 10'h305});
       sram.req(True, TechSramReq { addr: 8'h03, write: True, wdata: 32'hCAFE_5A5A, wstrb: 4'hF });
-    else if (st == 1)
+    end else if (st == 1) begin
+      serdes.laneCtrl(True, True, 3'd2, 2'b00);
+      serdes.txSym({10'h0FA, 10'h305});
       sram.req(True, TechSramReq { addr: 8'h03, write: False, wdata: 0, wstrb: 0 });
-    else
+    end else begin
+      serdes.laneCtrl(True, True, 3'd2, 2'b00);
+      serdes.txSym({10'h0FA, 10'h305});
       sram.req(False, unpack(0));
+    end
   endrule
 
   rule step;
+    if (st == 1) begin
+      if (serdes.pllLock || serdes.cdrLock != 2'b00) begin
+        $display("FAIL Ihp130 SerDes power-down guard failed");
+        $finish(1);
+      end
+    end
     if (st == 2) begin
       if (!sram.rvalid || sram.rdata != 32'hCAFE_5A5A) begin
         $display("FAIL Ihp130 Sram mismatch rdata=%h", sram.rdata);
@@ -47,11 +63,17 @@ module mkIhp130TechTb(Empty);
         $display("FAIL Ihp130 Pad padIn=%h", pad.padIn);
         $finish(1);
       end
-      if (!clk.locked || clk.curDiv != 4 || !pwr.pwrAck) begin
+      if (!clk.locked || clk.curDiv != 4 || !pwr.pwrAck || !phy.linkUp) begin
         $display("FAIL Ihp130 Clk/Pwr/Phy check");
         $finish(1);
       end
-      $display("PASS Ihp130TechTb: TechAbi sockets verified");
+    end
+    if (st == 5) begin
+      if (!serdes.pllLock || serdes.cdrLock != 2'b11 || serdes.rxSym != {10'h0FA, 10'h305}) begin
+        $display("FAIL Ihp130 SerDes PMA pll=%b cdr=%b rx=%h", serdes.pllLock, serdes.cdrLock, serdes.rxSym);
+        $finish(1);
+      end
+      $display("PASS Ihp130TechTb: TechAbi + all-digital SerDes PMA verified");
       $finish(0);
     end
     st <= st + 1;
