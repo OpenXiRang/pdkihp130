@@ -116,13 +116,13 @@ entries:
     source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   blitter:
     base:
-      fixed: 9144.12
-    cells: 704
+      fixed: 9084.17
+    cells: 703
     sta: true
     wns_ns: 0.0
     tns_ns: 0.0
-    slack_ns: 8.39
-    fmax_mhz: 243.31
+    slack_ns: 8.54
+    fmax_mhz: 252.53
     source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys + OpenROAD OpenSTA 26Q4
   bridge:
     base:
@@ -246,8 +246,8 @@ entries:
     source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   dcls:
     base:
-      fixed: 5468.3
-    cells: 320
+      fixed: 5471.93
+    cells: 321
     sta: true
     wns_ns: 0.0
     tns_ns: 0.0
@@ -276,13 +276,13 @@ entries:
     source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   dsi:
     base:
-      fixed: 943.49
-    cells: 65
+      fixed: 914.46
+    cells: 63
     sta: true
     wns_ns: 0.0
     tns_ns: 0.0
-    slack_ns: 12.0
-    fmax_mhz: 2000.0
+    slack_ns: 11.98
+    fmax_mhz: 1923.08
     source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys + OpenROAD OpenSTA 26Q4
   dvp:
     base:
@@ -296,13 +296,13 @@ entries:
     source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   edp:
     base:
-      fixed: 1652.84
-    cells: 111
+      fixed: 1625.59
+    cells: 102
     sta: true
     wns_ns: 0.0
     tns_ns: 0.0
-    slack_ns: 11.36
-    fmax_mhz: 877.19
+    slack_ns: 11.28
+    fmax_mhz: 819.67
     source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys + OpenROAD OpenSTA 26Q4
   efuse:
     base:
@@ -467,13 +467,13 @@ entries:
     source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   hrpwm:
     base:
-      fixed: 2142.54
-    cells: 177
+      fixed: 2242.49
+    cells: 186
     sta: true
     wns_ns: 0.0
     tns_ns: 0.0
-    slack_ns: 11.04
-    fmax_mhz: 684.93
+    slack_ns: 10.96
+    fmax_mhz: 649.35
     source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys + OpenROAD OpenSTA 26Q4
   hwpe:
     base:
@@ -557,13 +557,13 @@ entries:
     source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   isp:
     base:
-      fixed: 1277.34
-    cells: 72
+      fixed: 22970.76
+    cells: 1953
     sta: true
     wns_ns: 0.0
     tns_ns: 0.0
-    slack_ns: 11.82
-    fmax_mhz: 1470.59
+    slack_ns: 4.9
+    fmax_mhz: 131.58
     source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys + OpenROAD OpenSTA 26Q4
   jesd204:
     base:
@@ -617,13 +617,13 @@ entries:
     source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   lpddr4:
     base:
-      fixed: 604.16
-    cells: 40
+      fixed: 987.03
+    cells: 65
     sta: true
     wns_ns: 0.0
     tns_ns: 0.0
-    slack_ns: 11.55
-    fmax_mhz: 1052.63
+    slack_ns: 11.33
+    fmax_mhz: 854.7
     source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys + OpenROAD OpenSTA 26Q4
   lpic:
     base:
@@ -727,13 +727,13 @@ entries:
     source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   opi:
     base:
-      fixed: 28831.99
-    cells: 2471
+      fixed: 141768.18
+    cells: 11981
     sta: true
     wns_ns: 0.0
     tns_ns: 0.0
-    slack_ns: 9.97
-    fmax_mhz: 395.26
+    slack_ns: 3.61
+    fmax_mhz: 112.49
     source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys + OpenROAD OpenSTA 26Q4
   otbn:
     base:
@@ -987,13 +987,13 @@ entries:
     source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   sinc3:
     base:
-      fixed: 18746.38
+      fixed: 18984.63
     cells: 1200
     sta: true
     wns_ns: 0.0
     tns_ns: 0.0
-    slack_ns: 7.08
-    fmax_mhz: 184.5
+    slack_ns: 7.1
+    fmax_mhz: 185.19
     source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys + OpenROAD OpenSTA 26Q4
   spacewire:
     base:
