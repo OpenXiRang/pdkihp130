@@ -1,0 +1,40 @@
+# IEEE 1801 UPF power intent for ihp-sg13g2 designs/soc_mcu (XR-PWR-001)
+upf_version 2.1
+create_power_domain PD_AON -include_scope
+create_power_domain PD_SW  -elements {sw_payload_r}
+
+create_supply_net VDD_AON
+create_supply_net VDD_SW
+create_supply_net VSS
+set_domain_supply_net PD_AON -primary_power_net VDD_AON -primary_ground_net VSS
+set_domain_supply_net PD_SW  -primary_power_net VDD_SW  -primary_ground_net VSS
+
+create_power_switch PSW_CORE -domain PD_SW \
+  -input_supply_port {in VDD_AON} \
+  -output_supply_port {out VDD_SW} \
+  -control_port {ctrl sw_pwr_on_r} \
+  -on_state {ON in {ctrl}} \
+  -off_state {OFF {!ctrl}}
+
+set_isolation ISO_SW_TO_AON -domain PD_SW \
+  -isolation_power_net VDD_AON \
+  -isolation_ground_net VSS \
+  -clamp_value 0 \
+  -applies_to outputs
+
+set_isolation_control ISO_SW_TO_AON -domain PD_SW \
+  -isolation_signal iso_en_r \
+  -isolation_sense high \
+  -location parent
+
+set_retention RET_SW -domain PD_SW \
+  -retention_power_net VDD_AON \
+  -retention_ground_net VSS \
+  -save_signal {ret_save_r high} \
+  -restore_signal {sw_pwr_on_r high}
+
+set_level_shifter LS_CORE_TO_IO -domain PD_AON \
+  -applies_to outputs \
+  -rule low_to_high \
+  -location self
+# Nominal domains: core=1.20V, io=3.30V

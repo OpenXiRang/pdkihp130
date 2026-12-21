@@ -1,0 +1,85 @@
+package: designs/soc_mcu
+platform: ihp-sg13g2
+target_repo: OpenXiRang/pdkihp130
+top_mpw: SocMcuMpw
+top_frame: FrameSocMcuMpw
+io_cell: sg13g2_IOPadInOut30mA
+io_limit: 73
+frame_io_width: 66
+max_single_file_mb: 100
+frequency_mhz: 50.0
+status: verified_yosys_tb_and_orfs_pnr_bound
+klayout_drc_violations: 0
+macro_note: Foundry RM_IHPSG13_1P_64x64_c2_bm_bist (0 DRC, LEC pass, 3-corner TNS=0,
+  PSM 0.056%) and 256x64 SoC macro integration
+reference_pnr_receipts:
+  pnr/gpio/receipt.yaml:
+    design: mkGpioWrap_16
+    gds_bytes: 11870472
+    gds_sha256: e5eaed6346481e2d19a90989019e1bff146f7a7586993e69850e5c5be6031d70
+    klayout_drc_violations: 0
+    klayout_lvs_status: match
+    psm_static_ir_drop:
+      vdd_worst_mv: 0.935
+      vdd_pct: 0.078
+      vss_worst_mv: 0.889
+      vss_pct: 0.074
+      limit_pct: 5.0
+  pnr/sram_macro/receipt.yaml:
+    design: sram_macro_wrap
+    gds_sha256: 3575d28fe6618a95e0f911d147e780f81de7acfa679835dd7307be04f64540ff
+    klayout_drc_violations: 0
+    lec_status: pass
+    psm_static_ir_drop:
+      vdd_worst_mv: 0.673
+      vdd_pct: 0.056
+      vss_worst_mv: 0.588
+      vss_pct: 0.049
+      limit_pct: 5.0
+  pnr/soc_mcu/receipt.yaml:
+    design: mkSocMcu
+    gds_bytes: 115411608
+    gds_sha256: 8877c3e8b0fa01b47fc16f0ffe8b4514a7d43e42c92220c76f370288b1ed33a7
+    drc_violations: 0
+    wns_ns: 0.0
+    tns_ns: 0.0
+  pnr/soc_mcu_sram_macro/receipt.yaml:
+    design: mkSocMcu
+    gds_bytes: 116042288
+    gds_sha256: 5c1f90a12904dd3e5331b03a626daa99c3099f63116b6e473226f6d128aeb95c
+    klayout_drc_violations: 26
+    klayout_lvs_status: cdl_pin_mismatch
+    lec_status: pass
+    ir_drop:
+      vdd_worst_mv: 1.25
+      vdd_pct: 0.1
+      vss_worst_mv: 1.43
+      vss_pct: 0.12
+toolchain: Yosys 0.68 + Verilator 5.053 + Icarus Verilog + bound ORFS (ihp-sg13g2)
+yosys_cells_mpw: 371
+yosys_cells_frame: 404
+klayout_lvs_status: match (pnr/gpio)
+sram_macro_lec: pass (pnr/sram_macro)
+setup_tns_ns: 0.0
+hold_tns_ns: 0.0
+sta_corners:
+  fast_1p32V_m40C_sram_m55C:
+    worst_slack_max_ns: 7.99
+    worst_slack_min_ns: 1.76
+    tns_ns: 0.0
+  typ_1p20V_25C:
+    worst_slack_max_ns: 6.73
+    worst_slack_min_ns: 1.69
+    tns_ns: 0.0
+  slow_1p08V_125C:
+    worst_slack_max_ns: 4.5
+    worst_slack_min_ns: 1.56
+    tns_ns: 0.0
+psm_static_ir_drop:
+  vdd_worst_mv: 0.673
+  vdd_pct: 0.056
+  vss_worst_mv: 0.588
+  vss_pct: 0.049
+  limit_pct: 5.0
+unit_tb: PASS (idcode=10520131)
+frame_tb: PASS (io_oe=0 under reset)

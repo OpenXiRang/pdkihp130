@@ -1,0 +1,24 @@
+{
+  "name": "soc_mcu",
+  "pdk": "ihp-sg13g2",
+  "maximum_cell_num": 200000,
+  "maximum_area_um2": 4410000,
+  "max_single_file_mb": 100,
+  "io_limit": 73,
+  "used_io_bits": 49,
+  "die_bbox_um": [
+    0,
+    0,
+    2100,
+    2100
+  ],
+  "pad_count_total": 41,
+  "io_cell": "sg13g2_IOPadInOut30mA",
+  "defenses": [
+    "SafeBootRom",
+    "XR-PWR-001",
+    "XR-DFT-001",
+    "XR-PAD-001",
+    "IEEE-1149.1"
+  ]
+}

@@ -1,0 +1,55 @@
+VERSION 5.8 ;
+DESIGN SocMcuMpw_padring ;
+UNITS DISTANCE MICRONS 1000 ;
+DIEAREA ( 0 0 ) ( 2100000 2100000 ) ;
+COMPONENTS 4 ;
+- corner_sw sg13g2_IOPadInOut30mA_CORNER + PLACED ( 0 0 ) N ;
+- corner_se sg13g2_IOPadInOut30mA_CORNER + PLACED ( 2100000 0 ) W ;
+- corner_ne sg13g2_IOPadInOut30mA_CORNER + PLACED ( 2100000 2100000 ) S ;
+- corner_nw sg13g2_IOPadInOut30mA_CORNER + PLACED ( 0 2100000 ) E ;
+END COMPONENTS
+PINS 41 ;
+- io_vdd_n0 + NET io_vdd_n0 + PLACED ( 161538 2100000 ) S ;
+- gpio_0 + NET gpio_0 + PLACED ( 323076 2100000 ) S ;
+- gpio_1 + NET gpio_1 + PLACED ( 484615 2100000 ) S ;
+- gpio_2 + NET gpio_2 + PLACED ( 646153 2100000 ) S ;
+- gpio_3 + NET gpio_3 + PLACED ( 807692 2100000 ) S ;
+- io_vss_n0 + NET io_vss_n0 + PLACED ( 969230 2100000 ) S ;
+- io_vdd_n1 + NET io_vdd_n1 + PLACED ( 1130769 2100000 ) S ;
+- gpio_4 + NET gpio_4 + PLACED ( 1292307 2100000 ) S ;
+- gpio_5 + NET gpio_5 + PLACED ( 1453846 2100000 ) S ;
+- gpio_6 + NET gpio_6 + PLACED ( 1615384 2100000 ) S ;
+- gpio_7 + NET gpio_7 + PLACED ( 1776923 2100000 ) S ;
+- io_vss_n1 + NET io_vss_n1 + PLACED ( 1938461 2100000 ) S ;
+- io_vdd_s0 + NET io_vdd_s0 + PLACED ( 150000 0 ) N ;
+- clk + NET clk + PLACED ( 300000 0 ) N ;
+- rst_n + NET rst_n + PLACED ( 450000 0 ) N ;
+- boot_rescue_i + NET boot_rescue_i + PLACED ( 600000 0 ) N ;
+- uart_rx_i + NET uart_rx_i + PLACED ( 750000 0 ) N ;
+- uart_tx_o + NET uart_tx_o + PLACED ( 900000 0 ) N ;
+- io_vss_s0 + NET io_vss_s0 + PLACED ( 1050000 0 ) N ;
+- io_vdd_s1 + NET io_vdd_s1 + PLACED ( 1200000 0 ) N ;
+- spi_sck_i + NET spi_sck_i + PLACED ( 1350000 0 ) N ;
+- spi_mosi_i + NET spi_mosi_i + PLACED ( 1500000 0 ) N ;
+- spi_cs_n_i + NET spi_cs_n_i + PLACED ( 1650000 0 ) N ;
+- irq_o + NET irq_o + PLACED ( 1800000 0 ) N ;
+- io_vss_s1 + NET io_vss_s1 + PLACED ( 1950000 0 ) N ;
+- io_vdd_e0 + NET io_vdd_e0 + PLACED ( 2100000 210000 ) W ;
+- scan_en_i + NET scan_en_i + PLACED ( 2100000 420000 ) W ;
+- scan_in_i + NET scan_in_i + PLACED ( 2100000 630000 ) W ;
+- scan_out_o + NET scan_out_o + PLACED ( 2100000 840000 ) W ;
+- jtag_tck_i + NET jtag_tck_i + PLACED ( 2100000 1050000 ) W ;
+- jtag_tms_i + NET jtag_tms_i + PLACED ( 2100000 1260000 ) W ;
+- jtag_tdi_i + NET jtag_tdi_i + PLACED ( 2100000 1470000 ) W ;
+- jtag_tdo_o + NET jtag_tdo_o + PLACED ( 2100000 1680000 ) W ;
+- io_vss_e0 + NET io_vss_e0 + PLACED ( 2100000 1890000 ) W ;
+- io_vdd_w0 + NET io_vdd_w0 + PLACED ( 0 262500 ) E ;
+- pwr_req_off_i + NET pwr_req_off_i + PLACED ( 0 525000 ) E ;
+- sw_pwr_on_o + NET sw_pwr_on_o + PLACED ( 0 787500 ) E ;
+- iso_en_o + NET iso_en_o + PLACED ( 0 1050000 ) E ;
+- ret_save_o + NET ret_save_o + PLACED ( 0 1312500 ) E ;
+- rescue_active_o + NET rescue_active_o + PLACED ( 0 1575000 ) E ;
+- io_vss_w0 + NET io_vss_w0 + PLACED ( 0 1837500 ) E ;
+END PINS
+# ring_meta: filler=auto power_cut=auto seal_ring=auto target=pdkihp130
+END DESIGN

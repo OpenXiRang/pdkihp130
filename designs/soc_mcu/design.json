@@ -1,0 +1,25 @@
+{
+  "name": "soc_mcu",
+  "module": "SocMcuMpw",
+  "frame_module": "FrameSocMcuMpw",
+  "pdk": "ihp-sg13g2",
+  "io_width": 66,
+  "io_limit": 73,
+  "sources": [
+    "rtl/SocMcuMpw.sv",
+    "rtl/FrameSocMcuMpw.sv"
+  ],
+  "padring": {
+    "sv": "padring/soc_mcu_padring.sv",
+    "def": "padring/soc_mcu_padring.def",
+    "io_cell": "sg13g2_IOPadInOut30mA"
+  },
+  "constraints": {
+    "sdc": "constraints/soc_mcu.sdc",
+    "upf": "constraints/soc_mcu.upf"
+  },
+  "tests": {
+    "unit": "tests/SocMcuMpwTb.sv",
+    "frame": "tests/FrameSocMcuMpwTb.sv"
+  }
+}
