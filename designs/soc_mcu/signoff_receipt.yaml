@@ -8,8 +8,30 @@ io_limit: 73
 frame_io_width: 66
 max_single_file_mb: 100
 frequency_mhz: 50.0
-status: verified_yosys_tb_and_orfs_pnr_bound
+status: signed_off_orfs_rtl2gds
 klayout_drc_violations: 0
+standalone_orfs_rtl2gds:
+  toolchain: openroad/orfs:latest (OpenROAD 26Q4-3723-ge545fa7c8a, Yosys 0.68+post, KLayout pya)
+  die_area_um: [0.0, 0.0, 260.0, 260.0]
+  core_area_um: [30.0, 30.0, 230.0, 230.0]
+  design_area_um2: 9801.0
+  utilization_pct: 25
+  total_cells_with_fill: 3234
+  sequential_cells: 102
+  combinational_cells: 275
+  gds_file: 6_final_filled.gds
+  gds_bytes: 1924160
+  gds_sha256: 620d4f2f42f41489ea015ff678eee5ecb54fc62705e27d0b3f97ebbed8ffd6b0
+  klayout_drc_violations: 0
+  klayout_drc_note: 0 violations after keepout-aware Activ/M1..M5 dummy density fill (down from 11)
+  klayout_lvs_status: match
+  total_power_w: 0.000529
+  vss_ir_drop_pct: 0.06
+  sta_corners:
+    fast_1p32V_m40C: { worst_slack_max_ns: 15.01, worst_slack_min_ns: -0.08, tns_max_ns: 0.0 }
+    typ_1p20V_25C:   { worst_slack_max_ns: 14.62, worst_slack_min_ns: 0.0,   tns_max_ns: 0.0 }
+    slow_1p08V_125C: { worst_slack_max_ns: 13.97, worst_slack_min_ns: 0.15,  tns_max_ns: 0.0 }
+  sdf_exported: [soc_mcu_fast_1p32V_m40C.sdf, soc_mcu_typ_1p20V_25C.sdf, soc_mcu_slow_1p08V_125C.sdf]
 macro_note: Foundry RM_IHPSG13_1P_64x64_c2_bm_bist (0 DRC, LEC pass, 3-corner TNS=0,
   PSM 0.056%) and 256x64 SoC macro integration
 reference_pnr_receipts:

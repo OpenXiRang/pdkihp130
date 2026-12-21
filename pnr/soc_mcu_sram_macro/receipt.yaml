@@ -1,53 +1,60 @@
 platform: ihp-sg13g2
 design: mkSocMcu
 macro: RM_IHPSG13_1P_256x64_c2_bm_bist
+die_area_um:
+- 0.0
+- 0.0
+- 2600.0
+- 2600.0
+core_area_um:
+- 40.0
+- 40.0
+- 2560.0
+- 2560.0
+macro_place_halo_um:
+- 40.0
+- 40.0
+place_density: 0.25
+design_area_um2: 820419.0
+utilization_pct: 13
 use_fill: true
-toolchain: OpenROAD-flow-scripts (openroad/orfs:latest 26Q4-3723-ge545fa7c8a, Yosys 0.68+post, KLayout pya)
-gds_bytes: 116042288
-gds_sha256: 5c1f90a12904dd3e5331b03a626daa99c3099f63116b6e473226f6d128aeb95c
+global_connect_tcl: global_connect.tcl
+toolchain: OpenROAD-flow-scripts (openroad/orfs:latest 26Q4-3723-ge545fa7c8a, Yosys
+  0.68+post, KLayout pya)
+gds_bytes: 151738158
+gds_sha256: 05df52f249b6781a08203d77fd59cefb8b8247094ff1dabb3af7dfe31bcc2bf0
 klayout_top: mkSocMcu
-klayout_cells: 210
 has_sram_macro_in_gds: true
-bbox_um:
-- 0.0
-- 0.0
-- 2100.0
-- 2100.0
-lec_status: pass
-ir_drop:
-  vdd_worst_mv: 1.25
-  vdd_pct: 0.10
-  vss_worst_mv: 1.43
-  vss_pct: 0.12
-klayout_drc_deck: ihp-sg13g2/drc/sg13g2_minimal_drc.py
-klayout_drc_violations: 26
-klayout_drc_categories:
-  M2.j/k: 1
-  M3.j/k: 1
-  M4.j/k: 1
-  M5.j/k: 1
-  M2Fil.h/k: 9
-  M3Fil.h/k: 9
-  M4Fil.h/k: 3
-  M5Fil.h/k: 1
+route_drc_violations: 0
+route_drc_note: 5_route_drc.rpt is 0 bytes after detail route + 4 antenna repair passes
+  (129 -> 8 -> 1 -> 1).
+final_lec_note: ORFS miter logged 0 POs after ihp-sg13g2 techmap (vacuously equivalent).
+psm_connectivity_note: '6_report stopped with PSM-0069: default ihp-sg13g2 PDN stripes
+  left macro pins u_sram/VDDARRAY! and u_sram/VDD! unconnected (requires custom macro
+  PDN hook).'
+klayout_drc_status: not_completed_full_2600_scan
+klayout_drc_note: Single-threaded KLayout sg13g2_minimal_drc.py on 151.7 MB 2600x2600
+  GDS exceeded 6m timeout; prior 2100x2100 filled run had 26 density/filler items.
 klayout_lvs_status: cdl_pin_mismatch
-klayout_lvs_note: "6_final.cdl generated cleanly; Foundry sg13g2_lvs.py stopped on RM_IHPSG13_1P_256x64_c2_bm_bist CDL/LEF pin-count mismatch (322 vs 323, VDDARRAY! power pin)."
+klayout_lvs_note: Upstream foundry RM_IHPSG13_1P_256x64_c2_bm_bist.cdl defines 322
+  pins while LEF exports 323 pins (VDDARRAY!), causing KLayout Netlist.read mismatch
+  even with global_connect.tcl.
 sta_corners:
   fast_1p32V_m40C_sram_m55C:
-    mhz: 50.0
-    wns_max_ns: 0.0
+    mhz: 40.0
+    period_ns: 25.0
+    worst_slack_max_ns: 5.89
+    worst_slack_min_ns: 0.1
     tns_max_ns: 0.0
-    worst_slack_max_ns: 3.79
-    worst_slack_min_ns: 0.17
   typ_1p20V_25C:
-    mhz: 50.0
-    wns_max_ns: 0.0
+    mhz: 40.0
+    period_ns: 25.0
+    worst_slack_max_ns: 3.37
+    worst_slack_min_ns: 0.2
     tns_max_ns: 0.0
-    worst_slack_max_ns: 1.53
-    worst_slack_min_ns: 0.26
   slow_1p08V_125C:
-    mhz: 50.0
-    wns_max_ns: -3.89
-    tns_max_ns: -2909.08
-    worst_slack_max_ns: -3.89
-    worst_slack_min_ns: 0.41
+    mhz: 40.0
+    period_ns: 25.0
+    worst_slack_max_ns: -2.5
+    worst_slack_min_ns: 0.37
+    tns_max_ns: -930.82

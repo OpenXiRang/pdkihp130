@@ -1,0 +1,19 @@
+{
+  "die_mm": [
+    1.0,
+    1.0
+  ],
+  "io_width": 66,
+  "io_limit": 73,
+  "maximum_cell_num": 100000,
+  "max_single_file_mb": 100,
+  "subsystems": [
+    "dual-tile-smp-amp",
+    "l1-coherent-cache",
+    "2x2-wormhole-noc",
+    "eth-rmii-crc32",
+    "safe-boot-rom",
+    "dft-scan-8b",
+    "upf-iso"
+  ]
+}

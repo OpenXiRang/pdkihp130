@@ -1,0 +1,4 @@
+upf_version 2.1
+create_power_domain PD_TOP
+create_power_domain PD_CORE -elements {u_core}
+set_isolation iso_core -domain PD_CORE -isolation_signal pwr_iso_en -isolation_sense high -clamp_value 0 -location parent

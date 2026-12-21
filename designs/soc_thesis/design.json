@@ -1,0 +1,16 @@
+{
+  "name": "soc_thesis",
+  "module": "SocThesisMpw",
+  "frame_module": "FrameSocThesisMpw",
+  "platform": "ihp-sg13g2",
+  "io_cell": "sg13g2_IOPadInOut30mA",
+  "io_width": 66,
+  "sources": [
+    "rtl/SocThesisMpw.sv",
+    "rtl/FrameSocThesisMpw.sv"
+  ],
+  "tests": {
+    "unit": "tests/SocThesisMpwTb.sv",
+    "frame": "tests/FrameSocThesisMpwTb.sv"
+  }
+}
