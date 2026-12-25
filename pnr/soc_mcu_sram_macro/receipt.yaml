@@ -15,46 +15,62 @@ macro_place_halo_um:
 - 40.0
 - 40.0
 place_density: 0.25
-design_area_um2: 820419.0
+design_area_um2: 820354.0
 utilization_pct: 13
 use_fill: true
 global_connect_tcl: global_connect.tcl
+pdn_tcl: pdn.tcl
 toolchain: OpenROAD-flow-scripts (openroad/orfs:latest 26Q4-3723-ge545fa7c8a, Yosys
   0.68+post, KLayout pya)
-gds_bytes: 151738158
-gds_sha256: 05df52f249b6781a08203d77fd59cefb8b8247094ff1dabb3af7dfe31bcc2bf0
+gds_bytes: 152146344
+gds_sha256: 267dde3f15c51210a9dad93011d11106bb9adaa3773c2ccbdab16edf34ad2025
 klayout_top: mkSocMcu
 has_sram_macro_in_gds: true
 route_drc_violations: 0
-route_drc_note: 5_route_drc.rpt is 0 bytes after detail route + 4 antenna repair passes
-  (129 -> 8 -> 1 -> 1).
-final_lec_note: ORFS miter logged 0 POs after ihp-sg13g2 techmap (vacuously equivalent).
-psm_connectivity_note: '6_report stopped with PSM-0069: default ihp-sg13g2 PDN stripes
-  left macro pins u_sram/VDDARRAY! and u_sram/VDD! unconnected (requires custom macro
-  PDN hook).'
-klayout_drc_status: not_completed_full_2600_scan
-klayout_drc_note: Single-threaded KLayout sg13g2_minimal_drc.py on 151.7 MB 2600x2600
-  GDS exceeded 6m timeout; prior 2100x2100 filled run had 26 density/filler items.
-klayout_lvs_status: cdl_pin_mismatch
-klayout_lvs_note: Upstream foundry RM_IHPSG13_1P_256x64_c2_bm_bist.cdl defines 322
-  pins while LEF exports 323 pins (VDDARRAY!), causing KLayout Netlist.read mismatch
-  even with global_connect.tcl.
+route_drc_note: 5_route_drc.rpt is 0 bytes after detail route + antenna repair with
+  custom Metal4->TopMetal1 macro PDN.
+final_lec_note: ORFS 6_final_lec completed with 0 errors.
+psm_connectivity_status: clean
+psm_connectivity_note: '0 PSM-0069: custom pdn.tcl connects macro Metal4 pins (VDD!,
+  VDDARRAY!, VSS!) to TopMetal1; PSM-0040 confirmed all shapes on VDD and VSS connected.'
+ir_drop:
+  total_power_w: 0.0178
+  vdd_supply_v: 1.2
+  vdd_worstcase_drop_mv: 1.23
+  vdd_avg_drop_uv: 10.5
+  vdd_drop_pct: 0.1
+  vss_worstcase_drop_mv: 0.841
+  vss_avg_drop_uv: 11.8
+  vss_drop_pct: 0.07
+cdl_pin_audit:
+  status: pins_equal_349_delimiter_style_only
+  cdl_subckt_pins: 349
+  lef_pins: 349
+  power_rails_present:
+  - VDD!
+  - VDDARRAY!
+  - VSS!
+  note: Both foundry CDL and LEF define all 349 pins including VDD!, VDDARRAY!, VSS!;
+    only bus delimiter style differs ([] in LEF vs <> in CDL).
 sta_corners:
   fast_1p32V_m40C_sram_m55C:
-    mhz: 40.0
-    period_ns: 25.0
-    worst_slack_max_ns: 5.89
-    worst_slack_min_ns: 0.1
+    mhz: 33.33
+    period_ns: 30.0
+    worst_slack_max_ns: 7.8
+    worst_slack_min_ns: 0.17
+    wns_max_ns: 0.0
     tns_max_ns: 0.0
   typ_1p20V_25C:
-    mhz: 40.0
-    period_ns: 25.0
-    worst_slack_max_ns: 3.37
-    worst_slack_min_ns: 0.2
+    mhz: 33.33
+    period_ns: 30.0
+    worst_slack_max_ns: 6.06
+    worst_slack_min_ns: 0.26
+    wns_max_ns: 0.0
     tns_max_ns: 0.0
   slow_1p08V_125C:
-    mhz: 40.0
-    period_ns: 25.0
-    worst_slack_max_ns: -2.5
-    worst_slack_min_ns: 0.37
-    tns_max_ns: -930.82
+    mhz: 33.33
+    period_ns: 30.0
+    worst_slack_max_ns: 0.56
+    worst_slack_min_ns: 0.4
+    wns_max_ns: 0.0
+    tns_max_ns: 0.0

@@ -795,6 +795,16 @@ entries:
     slack_ns: 6.111
     fmax_mhz: 156.52
     source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
+  pqc:
+    base:
+      fixed: 123693.96
+    cells: 8157
+    sta: true
+    wns_ns: 0.0
+    tns_ns: 0.0
+    slack_ns: 4.91
+    fmax_mhz: 131.75
+    source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   ps2:
     base:
       fixed: 11826.0

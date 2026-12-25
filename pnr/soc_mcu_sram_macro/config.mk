@@ -3,6 +3,7 @@ export PLATFORM = ihp-sg13g2
 export VERILOG_FILES = /rtl/mkSocMcu.v /work/pnr/soc_mcu_sram_macro/RegFile_ihp130.v /rtl/SizedFIFO.v
 export SDC_FILE = /work/pnr/soc_mcu_sram_macro/constraint.sdc
 export GLOBAL_CONNECT_TCL = /work/pnr/soc_mcu_sram_macro/global_connect.tcl
+export PDN_TCL = /work/pnr/soc_mcu_sram_macro/pdn.tcl
 export ADDITIONAL_LEFS = /OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/lef/RM_IHPSG13_1P_256x64_c2_bm_bist.lef
 export ADDITIONAL_GDS = /OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/gds/RM_IHPSG13_1P_256x64_c2_bm_bist.gds
 export ADDITIONAL_TYP_LIBS = /OpenROAD-flow-scripts/flow/platforms/ihp-sg13g2/lib/RM_IHPSG13_1P_256x64_c2_bm_bist_typ_1p20V_25C.lib
