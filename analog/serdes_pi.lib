@@ -1,0 +1,16 @@
+library (pdkihp130_serdes_pi) {
+  cell (pdkihp130_serdes_pi) {
+    pg_pin (VDD) { pg_type : primary_power; }
+    pg_pin (VSS) { pg_type : primary_ground; }
+    pin (clk_in) { direction : input; }
+    pin (pi_code_0) { direction : input; }
+    pin (pi_code_1) { direction : input; }
+    pin (pi_code_2) { direction : input; }
+    pin (pi_code_3) { direction : input; }
+    pin (pi_code_4) { direction : input; }
+    pin (pi_code_5) { direction : input; }
+    pin (pi_en) { direction : input; }
+    pin (clk_out) { direction : output; }
+    pin (pi_locked) { direction : output; }
+  }
+}

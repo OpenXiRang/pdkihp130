@@ -1,0 +1,35 @@
+platform: ihp-sg13g2
+design: mkSourceSyncDdrFormalTop
+source_repo: xrphy (0 upper-layer changes)
+use_fill: true
+toolchain: OpenROAD-flow-scripts (openroad/orfs:latest)
+gds_bytes: 1176374
+gds_sha256: 4457bcd740a0fb6fcf5cce8975d33a781bd7c8cf440db45e09875b9d8a120ffb
+klayout_top: mkSourceSyncDdrFormalTop
+bbox_um:
+- 0.0
+- 0.0
+- 260.0
+- 260.0
+route_drc_violations: 0
+sta_corners:
+  fast_derate_0p80:
+    worst_slack_max_ns: 9.68
+    worst_slack_min_ns: 0.23
+    tns_ns: 0.0
+  typ_1p20V_25C:
+    worst_slack_max_ns: 8.97
+    worst_slack_min_ns: 0.29
+    tns_ns: 0.0
+  slow_derate_1p25:
+    worst_slack_max_ns: 8.08
+    worst_slack_min_ns: 0.36
+    tns_ns: 0.0
+psm_static_ir_drop:
+  total_power_w: 0.000332
+  vdd_worst_mv: 0.236
+  vdd_pct: 0.02
+  vss_worst_mv: 0.447
+  vss_pct: 0.037
+  limit_pct: 5.0
+klayout_note: ORFS 5_route_drc.rpt = 0 B; standalone klayout CLI not bundled in openroad/orfs:latest

@@ -1,0 +1,53 @@
+VERSION 5.8 ;
+MACRO pdkihp130_serdes_pi
+  CLASS BLOCK ;
+  SIZE 12.0 BY 10.0 ;
+  PIN clk_in
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END clk_in
+  PIN pi_code_0
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END pi_code_0
+  PIN pi_code_1
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END pi_code_1
+  PIN pi_code_2
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END pi_code_2
+  PIN pi_code_3
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END pi_code_3
+  PIN pi_code_4
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END pi_code_4
+  PIN pi_code_5
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END pi_code_5
+  PIN pi_en
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END pi_en
+  PIN clk_out
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END clk_out
+  PIN pi_locked
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END pi_locked
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+  END VSS
+END pdkihp130_serdes_pi

@@ -1,0 +1,23 @@
+library (pdkihp130_serdes_fe) {
+  cell (pdkihp130_serdes_fe) {
+    pg_pin (VDD) { pg_type : primary_power; }
+    pg_pin (VSS) { pg_type : primary_ground; }
+    pin (tx_seg_0) { direction : input; }
+    pin (tx_seg_1) { direction : input; }
+    pin (tx_seg_2) { direction : input; }
+    pin (tx_seg_3) { direction : input; }
+    pin (elec_idle) { direction : input; }
+    pin (vref_0) { direction : input; }
+    pin (vref_1) { direction : input; }
+    pin (vref_2) { direction : input; }
+    pin (vref_3) { direction : input; }
+    pin (vref_4) { direction : input; }
+    pin (vref_5) { direction : input; }
+    pin (rx_p) { direction : input; }
+    pin (rx_n) { direction : input; }
+    pin (rx_out_0) { direction : output; }
+    pin (rx_out_1) { direction : output; }
+    pin (rx_out_2) { direction : output; }
+    pin (rx_out_3) { direction : output; }
+  }
+}

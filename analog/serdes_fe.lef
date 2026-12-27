@@ -1,0 +1,81 @@
+VERSION 5.8 ;
+MACRO pdkihp130_serdes_fe
+  CLASS BLOCK ;
+  SIZE 12.0 BY 10.0 ;
+  PIN tx_seg_0
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END tx_seg_0
+  PIN tx_seg_1
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END tx_seg_1
+  PIN tx_seg_2
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END tx_seg_2
+  PIN tx_seg_3
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END tx_seg_3
+  PIN elec_idle
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END elec_idle
+  PIN vref_0
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END vref_0
+  PIN vref_1
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END vref_1
+  PIN vref_2
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END vref_2
+  PIN vref_3
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END vref_3
+  PIN vref_4
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END vref_4
+  PIN vref_5
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END vref_5
+  PIN rx_p
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END rx_p
+  PIN rx_n
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END rx_n
+  PIN rx_out_0
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END rx_out_0
+  PIN rx_out_1
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END rx_out_1
+  PIN rx_out_2
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END rx_out_2
+  PIN rx_out_3
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END rx_out_3
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+  END VSS
+END pdkihp130_serdes_fe
