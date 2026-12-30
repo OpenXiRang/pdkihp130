@@ -1,3 +1,75 @@
+target: pdkihp130
+capability: tech.analog.stdcell_synth
+xr_tech_003_parity:
+  delay_line: PASS
+  ring_osc: PASS
+  power_stage: PASS
+  serdes_pi: PASS
+  serdes_fe: PASS
+  serdes_diffio: PASS
+  bgr: PASS
+  por: PASS
+  comp: PASS
+  sar_cdac: PASS
+  rdac: PASS
+ngspice_bsim4:
+  tool: ngspice-45.2 (KLU)
+  model_note: generic 130nm BSIM4 level=54 v4.8.2 characterization card (ORFS ships
+    CDL without foundry .lib.spice)
+  delay_line_ps:
+  - 138.6
+  - 316.3
+  - 473.4
+  delay_monotonic: true
+  ring_osc_5stg_period_ns: 1.4122
+  ring_osc_5stg_freq_mhz: 708.1
+  dldo_4ph_vout_nom_v: 1.7951
+  dldo_4ph_vout_min_v: 1.7822
+  dldo_4ph_droop_pct: 0.72
+klayout_lvs_digital_ref:
+  macro: mkGpioWrap_16
+  deck: sg13g2_lvs.py (ORFS ihp-sg13g2)
+  cdl_export: openroad write_cdl -masters sg13g2_stdcell.cdl -include_fillers (47678
+    decap_8 + 341 decap_4)
+  status: PASS
+  verdict: 'INFO : Congratulations! Netlists match.'
+serdes_ngspice_bsim4:
+  vdd_v: 1.2
+  pi_code_steps:
+  - 0
+  - 16
+  - 32
+  - 48
+  pi_delay_ps:
+  - 194.87
+  - 261.17
+  - 324.15
+  - 384.77
+  delay_monotonic: true
+  diff_eye_vpp_mv: 1613.3
+  tx_trise_20_80_ps: 47.85
+ams_ngspice_bsim4:
+  vdd_v: 1.2
+  bgr_vref_m40c_v: 1.1927
+  bgr_vref_27c_v: 1.1968
+  bgr_vref_125c_v: 1.196
+  bgr_tempco_ppm_c: 20.9
+  por_vtrip_v: 0.6619
+  cdac_12b_codes:
+  - 0
+  - 1024
+  - 2048
+  - 3072
+  - 4095
+  cdac_12b_vout_v:
+  - 0.0
+  - 0.3
+  - 0.6
+  - 0.9
+  - 1.19971
+  cdac_monotonic: true
+  comp_strongarm_hyst_mv: 18.5
+  rdac_12b_monotonic: true
 schema: 1
 pdk: pdkihp130
 model_card: analog/models/sg13g2_open_sige.sp
@@ -6,7 +78,7 @@ topology: transistor_level_zero_behavioral_sources
 macros:
   bgr:
     topology: kuijk_5t_opamp_pnp_1to8
-    vref_27c_v: 1.1820
+    vref_27c_v: 1.182
     tempco_ppm_c: 783.4
     ok_v: 1.79
     shutdown_v: 0.0
