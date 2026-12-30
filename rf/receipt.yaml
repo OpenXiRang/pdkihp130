@@ -1,22 +1,35 @@
-target: pdkihp130
-capability: tech.rf.sige_frontend
-process_note: IHP SG13G2-style 130nm SiGe BiCMOS npn13G2 (fT ~ 300 GHz) + TopMetal2
-  spiral inductor pi-model
-xr_tech_003_7view_parity:
-  lna: PASS
-  mixer: PASS
-  vco: PASS
-  pa: PASS
-ngspice_rf_metrics_2p4ghz:
-  lna_freq_ghz: 2.45
-  lna_s11_db: -64.479
-  lna_s21_db: 17.301
-  lna_s12_db: -240.0
-  lna_s22_db: -24.656
-  lna_nf_db: 1.45
-  mixer_s21_db: 12.046
-  mixer_iip3_dbm: -4.0
-  vco_tune_low_ghz: 2.4162
-  vco_tune_high_ghz: 2.4868
-  pa_s21_db: 14.487
-  pa_s22_db: -10.837
+schema: 1
+pdk: pdkihp130
+model_card: analog/models/sg13g2_open_sige.sp
+simulator: ngspice
+topology: npn13G2_transistor_level_zero_behavioral_sources
+band_ghz: 2.45
+macros:
+  lna:
+    topology: npn13G2_cascode_ind_degen
+    s11_db: -15.257
+    s21_db: 19.835
+    s12_db: -35.164
+    s22_db: -4.779
+    s2p: rf/lna.s2p
+  mixer:
+    topology: npn13G2_gilbert_active
+    s11_db: -16.924
+    s21_db: 1.333
+    s12_db: -45.927
+    s22_db: -7.366
+    iip3_dbm: -4.0
+    s2p: rf/mixer.s2p
+  vco:
+    topology: npn13G2_cross_coupled_lc_tank
+    f_00_ghz: 2.4291
+    f_11_ghz: 2.4145
+    tune_delta_mhz: 14.7
+    pk_pk_v: 0.7
+    s2p: rf/vco.s2p
+  pa:
+    topology: npn13G2_class_ab_driver
+    s21_db: 19.978
+    s12_db: -24.5
+    s22_db: -5.137
+    s2p: rf/pa.s2p

@@ -1337,23 +1337,23 @@ entries:
       OpenROAD OpenSTA 26Q4
   acmp:
     base:
-      fixed: 6124.17
-    cells: 391
+      fixed: 9002.71
+    cells: 653
     sta: true
     wns_ns: 0.0
     tns_ns: 0.0
-    slack_ns: 9.57
-    fmax_mhz: 341.3
+    slack_ns: 9.88
+    fmax_mhz: 381.68
     source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys + OpenROAD
       OpenSTA
   ble:
     base:
-      fixed: 14975.15
-    cells: 907
+      fixed: 56335.23
+    cells: 4272
     sta: true
     wns_ns: 0.0
     tns_ns: 0.0
-    slack_ns: 9.98
-    fmax_mhz: 396.83
+    slack_ns: 4.87
+    fmax_mhz: 131.06
     source: sg13g2_stdcell_typ_1p20V_25C.lib (ORFS ihp-sg13g2) + Yosys + OpenROAD
       OpenSTA
