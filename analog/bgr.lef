@@ -1,0 +1,45 @@
+VERSION 5.8 ;
+MACRO pdkihp130_bgr
+  CLASS BLOCK ;
+  SIZE 36.0 BY 24.0 ;
+  PIN en
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END en
+  PIN trim_0
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END trim_0
+  PIN trim_1
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END trim_1
+  PIN trim_2
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END trim_2
+  PIN trim_3
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END trim_3
+  PIN vref
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END vref
+  PIN vptat
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END vptat
+  PIN ok
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END ok
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+  END VSS
+END pdkihp130_bgr

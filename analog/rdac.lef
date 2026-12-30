@@ -1,0 +1,73 @@
+VERSION 5.8 ;
+MACRO pdkihp130_rdac
+  CLASS BLOCK ;
+  SIZE 48.0 BY 32.0 ;
+  PIN vref
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END vref
+  PIN en
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END en
+  PIN code_0
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END code_0
+  PIN code_1
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END code_1
+  PIN code_2
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END code_2
+  PIN code_3
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END code_3
+  PIN code_4
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END code_4
+  PIN code_5
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END code_5
+  PIN code_6
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END code_6
+  PIN code_7
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END code_7
+  PIN code_8
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END code_8
+  PIN code_9
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END code_9
+  PIN code_10
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END code_10
+  PIN code_11
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END code_11
+  PIN vout
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END vout
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+  END VSS
+END pdkihp130_rdac

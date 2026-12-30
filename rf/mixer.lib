@@ -1,0 +1,15 @@
+library (pdkihp130_mixer) {
+  cell (pdkihp130_mixer) {
+    area : 5712.00 ;
+    pg_pin (VDD) { pg_type : primary_power; }
+    pg_pin (VSS) { pg_type : primary_ground; }
+    pin (rf_in) { direction : input; }
+    pin (lo_p) { direction : input; }
+    pin (lo_n) { direction : input; }
+    pin (en) { direction : input; }
+    pin (iq_0) { direction : input; }
+    pin (iq_1) { direction : input; }
+    pin (if_out) { direction : output; }
+    pin (ready) { direction : output; }
+  }
+}

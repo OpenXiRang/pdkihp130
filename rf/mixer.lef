@@ -1,0 +1,45 @@
+VERSION 5.8 ;
+MACRO pdkihp130_mixer
+  CLASS BLOCK ;
+  SIZE 84.0 BY 68.0 ;
+  PIN rf_in
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END rf_in
+  PIN lo_p
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END lo_p
+  PIN lo_n
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END lo_n
+  PIN en
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END en
+  PIN iq_0
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END iq_0
+  PIN iq_1
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END iq_1
+  PIN if_out
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END if_out
+  PIN ready
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END ready
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+  END VSS
+END pdkihp130_mixer

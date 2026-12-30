@@ -1,0 +1,37 @@
+VERSION 5.8 ;
+MACRO pdkihp130_comp
+  CLASS BLOCK ;
+  SIZE 28.0 BY 20.0 ;
+  PIN vin_p
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END vin_p
+  PIN vin_n
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END vin_n
+  PIN clk
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END clk
+  PIN hyst_0
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END hyst_0
+  PIN hyst_1
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END hyst_1
+  PIN dout
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END dout
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+  END VSS
+END pdkihp130_comp

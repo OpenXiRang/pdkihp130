@@ -1,0 +1,15 @@
+library (pdkihp130_lna) {
+  cell (pdkihp130_lna) {
+    area : 6480.00 ;
+    pg_pin (VDD) { pg_type : primary_power; }
+    pg_pin (VSS) { pg_type : primary_ground; }
+    pin (rf_in) { direction : input; }
+    pin (en) { direction : input; }
+    pin (gain_0) { direction : input; }
+    pin (gain_1) { direction : input; }
+    pin (gain_2) { direction : input; }
+    pin (bypass) { direction : input; }
+    pin (rf_out) { direction : output; }
+    pin (locked) { direction : output; }
+  }
+}

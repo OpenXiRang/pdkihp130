@@ -1,0 +1,15 @@
+library (pdkihp130_pa) {
+  cell (pdkihp130_pa) {
+    area : 7296.00 ;
+    pg_pin (VDD) { pg_type : primary_power; }
+    pg_pin (VSS) { pg_type : primary_ground; }
+    pin (rf_in) { direction : input; }
+    pin (tx_en) { direction : input; }
+    pin (pwr_0) { direction : input; }
+    pin (pwr_1) { direction : input; }
+    pin (ramp_en) { direction : input; }
+    pin (rf_out) { direction : output; }
+    pin (pa_ready) { direction : output; }
+    pin (vswr_fault) { direction : output; }
+  }
+}

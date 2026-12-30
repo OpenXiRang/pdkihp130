@@ -3,6 +3,7 @@ package Ihp130TechTb;
 import RegIf::*;
 import Pad::*;
 import TechAbi::*;
+import RfAbi::*;
 import Ihp130Tech::*;
 
 (* synthesize *)
@@ -17,6 +18,15 @@ module mkIhp130TechTb(Empty);
   TechFrontEndIfc#(2, 4, 4) sfe    <- mkIhp130SerdesFrontEnd;
   TechDiffIoIfc#(2)         sio    <- mkIhp130SerdesDiffIo;
 
+  TechBgrIfc              bgr    <- mkIhp130Bgr;
+  TechPorIfc              por    <- mkIhp130Por;
+  TechCompIfc             cmp    <- mkIhp130Comp;
+  TechSarFrontendIfc#(12) sar    <- mkIhp130SarFrontend;
+  TechDacFrontendIfc#(12) dac    <- mkIhp130DacFrontend;
+  TechLnaIfc              lna    <- mkIhp130Lna;
+  TechMixerIfc            mix    <- mkIhp130Mixer;
+  TechVcoPllIfc           vco    <- mkIhp130VcoPll;
+  TechPaIfc               pa     <- mkIhp130Pa;
   Reg#(Bit#(4)) st <- mkReg(0);
 
   rule drive;
@@ -34,6 +44,16 @@ module mkIhp130TechTb(Empty);
     clk.setDiv(4, False);
     pwr.ctrl(True, False, False);
     phy.laneCtrl(True, True, 0);
+    bgr.enable(True, 4'd8);
+    por.porThreshold(2'd1);
+    cmp.configure(True, 6'd16, True, False);
+    sar.driveDac(False, 12'h100, 4'd0);
+    dac.driveCode(True, 12'h555);
+    lna.ctrl(True, 3'd2, False);
+    mix.ctrl(True, True, 4'd4);
+    vco.tune(True, 8'h40, 4'd2);
+    pa.ctrl(True, 4'd8, False);
+
 
     if (st == 0) begin
       serdes.laneCtrl(True, True, 3'd2, 2'b11);
@@ -90,6 +110,14 @@ module mkIhp130TechTb(Empty);
       end
       if (!serdes.pllLock || serdes.cdrLock != 2'b11 || serdes.rxSym != {10'h0FA, 10'h305}) begin
         $display("FAIL Ihp130 SerDes PMA pll=%b cdr=%b rx=%h", serdes.pllLock, serdes.cdrLock, serdes.rxSym);
+        $finish(1);
+      end
+      if (!bgr.bgrReady || bgr.vrefMv != 12'd1200 || !por.porResetN || !cmp.compOut || !sar.compDecision || !dac.dacReady) begin
+        $display("FAIL Ihp130 AMS check");
+        $finish(1);
+      end
+      if (!lna.locked || !mix.ready || !vco.pllLocked || !pa.paReady || pa.vswrFault) begin
+        $display("FAIL Ihp130 RF check");
         $finish(1);
       end
       $display("PASS Ihp130TechTb: TechAbi + all-digital SerDes PMA verified");

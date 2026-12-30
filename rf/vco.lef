@@ -1,0 +1,45 @@
+VERSION 5.8 ;
+MACRO pdkihp130_vco
+  CLASS BLOCK ;
+  SIZE 108.0 BY 88.0 ;
+  PIN en
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END en
+  PIN freq_0
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END freq_0
+  PIN freq_1
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END freq_1
+  PIN cap_0
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END cap_0
+  PIN cap_1
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END cap_1
+  PIN lo_p
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END lo_p
+  PIN lo_n
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END lo_n
+  PIN pll_lock
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END pll_lock
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+  END VSS
+END pdkihp130_vco

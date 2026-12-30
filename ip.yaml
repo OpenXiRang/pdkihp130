@@ -19,6 +19,7 @@ provides:
 - tech.phy
 - tech.phy.oversample
 - tech.analog.stdcell_synth
+- tech.rf.sige_frontend
 - tech.flow
 deps:
   xrabi: ^0.1

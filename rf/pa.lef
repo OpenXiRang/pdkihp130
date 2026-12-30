@@ -1,0 +1,45 @@
+VERSION 5.8 ;
+MACRO pdkihp130_pa
+  CLASS BLOCK ;
+  SIZE 96.0 BY 76.0 ;
+  PIN rf_in
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END rf_in
+  PIN tx_en
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END tx_en
+  PIN pwr_0
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END pwr_0
+  PIN pwr_1
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END pwr_1
+  PIN ramp_en
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END ramp_en
+  PIN rf_out
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END rf_out
+  PIN pa_ready
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END pa_ready
+  PIN vswr_fault
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END vswr_fault
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+  END VSS
+END pdkihp130_pa

@@ -1,0 +1,22 @@
+library (pdkihp130_rdac) {
+  cell (pdkihp130_rdac) {
+    area : 1536.00 ;
+    pg_pin (VDD) { pg_type : primary_power; }
+    pg_pin (VSS) { pg_type : primary_ground; }
+    pin (vref) { direction : input; }
+    pin (en) { direction : input; }
+    pin (code_0) { direction : input; }
+    pin (code_1) { direction : input; }
+    pin (code_2) { direction : input; }
+    pin (code_3) { direction : input; }
+    pin (code_4) { direction : input; }
+    pin (code_5) { direction : input; }
+    pin (code_6) { direction : input; }
+    pin (code_7) { direction : input; }
+    pin (code_8) { direction : input; }
+    pin (code_9) { direction : input; }
+    pin (code_10) { direction : input; }
+    pin (code_11) { direction : input; }
+    pin (vout) { direction : output; }
+  }
+}

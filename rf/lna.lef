@@ -1,0 +1,45 @@
+VERSION 5.8 ;
+MACRO pdkihp130_lna
+  CLASS BLOCK ;
+  SIZE 90.0 BY 72.0 ;
+  PIN rf_in
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END rf_in
+  PIN en
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END en
+  PIN gain_0
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END gain_0
+  PIN gain_1
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END gain_1
+  PIN gain_2
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END gain_2
+  PIN bypass
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END bypass
+  PIN rf_out
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END rf_out
+  PIN locked
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END locked
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+  END VSS
+END pdkihp130_lna

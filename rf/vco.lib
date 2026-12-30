@@ -1,0 +1,15 @@
+library (pdkihp130_vco) {
+  cell (pdkihp130_vco) {
+    area : 9504.00 ;
+    pg_pin (VDD) { pg_type : primary_power; }
+    pg_pin (VSS) { pg_type : primary_ground; }
+    pin (en) { direction : input; }
+    pin (freq_0) { direction : input; }
+    pin (freq_1) { direction : input; }
+    pin (cap_0) { direction : input; }
+    pin (cap_1) { direction : input; }
+    pin (lo_p) { direction : output; }
+    pin (lo_n) { direction : output; }
+    pin (pll_lock) { direction : output; }
+  }
+}

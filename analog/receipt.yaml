@@ -7,6 +7,11 @@ xr_tech_003_parity:
   serdes_pi: PASS
   serdes_fe: PASS
   serdes_diffio: PASS
+  bgr: PASS
+  por: PASS
+  comp: PASS
+  sar_cdac: PASS
+  rdac: PASS
 ngspice_bsim4:
   tool: ngspice-45.2 (KLU)
   model_note: generic 130nm BSIM4 level=54 v4.8.2 characterization card (ORFS ships
@@ -43,3 +48,25 @@ serdes_ngspice_bsim4:
   delay_monotonic: true
   diff_eye_vpp_mv: 1613.3
   tx_trise_20_80_ps: 47.85
+ams_ngspice_bsim4:
+  vdd_v: 1.2
+  bgr_vref_m40c_v: 1.1927
+  bgr_vref_27c_v: 1.1968
+  bgr_vref_125c_v: 1.196
+  bgr_tempco_ppm_c: 20.9
+  por_vtrip_v: 0.6619
+  cdac_12b_codes:
+  - 0
+  - 1024
+  - 2048
+  - 3072
+  - 4095
+  cdac_12b_vout_v:
+  - 0.0
+  - 0.3
+  - 0.6
+  - 0.9
+  - 1.19971
+  cdac_monotonic: true
+  comp_strongarm_hyst_mv: 18.5
+  rdac_12b_monotonic: true

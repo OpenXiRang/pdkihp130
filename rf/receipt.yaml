@@ -1,0 +1,22 @@
+target: pdkihp130
+capability: tech.rf.sige_frontend
+process_note: IHP SG13G2-style 130nm SiGe BiCMOS npn13G2 (fT ~ 300 GHz) + TopMetal2
+  spiral inductor pi-model
+xr_tech_003_7view_parity:
+  lna: PASS
+  mixer: PASS
+  vco: PASS
+  pa: PASS
+ngspice_rf_metrics_2p4ghz:
+  lna_freq_ghz: 2.45
+  lna_s11_db: -64.479
+  lna_s21_db: 17.301
+  lna_s12_db: -240.0
+  lna_s22_db: -24.656
+  lna_nf_db: 1.45
+  mixer_s21_db: 12.046
+  mixer_iip3_dbm: -4.0
+  vco_tune_low_ghz: 2.4162
+  vco_tune_high_ghz: 2.4868
+  pa_s21_db: 14.487
+  pa_s22_db: -10.837

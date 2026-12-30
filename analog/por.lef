@@ -1,0 +1,29 @@
+VERSION 5.8 ;
+MACRO pdkihp130_por
+  CLASS BLOCK ;
+  SIZE 24.0 BY 18.0 ;
+  PIN thr_0
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END thr_0
+  PIN thr_1
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END thr_1
+  PIN rst_n
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END rst_n
+  PIN pok
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END pok
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+  END VSS
+END pdkihp130_por
