@@ -1338,7 +1338,7 @@ entries:
   acmp:
     base:
       fixed: 6124.17
-    cells: 0
+    cells: 391
     sta: true
     wns_ns: 0.0
     tns_ns: 0.0
@@ -1349,7 +1349,7 @@ entries:
   ble:
     base:
       fixed: 14975.15
-    cells: 0
+    cells: 907
     sta: true
     wns_ns: 0.0
     tns_ns: 0.0
